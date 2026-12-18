@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 2,
+  "transmuteMap": {
+    "1237": { "expectedCount": 1, "tier": "gold", "label": "质变：黄金阶" },
+    "1238": { "expectedCount": 1, "tier": "prismatic", "label": "质变：棱彩阶" },
+    "1243": { "expectedCount": 2, "tier": "any", "label": "质变：混沌" }
+  },
+  "diminishingTags": ["ability_haste"],
+  "archetypeLabels": {
+    "vamp_sustain": "吸血续航",
+    "low_hp_clutch": "残血反杀",
+    "heal_to_dmg": "治疗转伤",
+    "heal_shield_amp": "护盾治疗",
+    "dot_burn": "持续灼烧",
+    "crit_spell": "技能暴击",
+    "on_hit": "特效攻速",
+    "hp_stack": "叠血巨坦",
+    "cc_trigger": "控制联动",
+    "ult_combo": "大招爆发",
+    "auto_cast": "自动施法",
+    "snowball_summoner": "雪球突进"
+  },
+  "augmentTags": {
+    "1001": ["tank_bruiser", "ad_scale"],
+    "1002": ["ability_haste"],
+    "1004": ["ad_scale", "ap_scale", "vamp_sustain"],
+    "1005": ["heal_shield_amp"],
+    "1006": ["dash_mobility", "ult_combo"],
+    "1007": ["ad_scale"],
+    "1011": ["ult_combo"],
+    "1013": ["hp_stack", "tank_bruiser"],
+    "1015": ["heal_to_dmg", "ap_scale"],
+    "1018": ["cc_trigger", "tank_bruiser", "heal_shield_amp"],
+    "1019": ["dash_mobility", "ability_haste"],
+    "1020": ["low_hp_clutch", "heal_shield_amp", "tank_bruiser"],
+    "1022": ["attack_speed"],
+    "1025": ["low_hp_clutch"],
+    "1026": ["dash_mobility", "attack_speed"],
+    "1027": ["dash_mobility", "ad_scale"],
+    "1028": ["spell_proc", "ability_haste"],
+    "1029": ["on_hit", "spell_proc"],
+    "1030": ["ability_haste", "ap_scale"],
+    "1034": ["heal_shield_amp"],
+    "1036": ["dot_burn", "ap_scale"],
+    "1037": ["heal_shield_amp", "vamp_sustain"],
+    "1038": ["crit_chance", "attack_speed"],
+    "1041": ["hp_stack", "tank_bruiser"],
+    "1044": ["cc_trigger", "spell_proc"],
+    "1045": ["dot_burn", "ability_haste", "spell_proc"],
+    "1046": ["dot_burn", "spell_proc"],
+    "1047": ["crit_chance"],
+    "1048": ["crit_spell", "crit_chance"],
+    "1051": ["on_hit", "attack_speed"],
+    "1053": ["hp_stack", "ability_haste", "ap_scale"],
+    "1054": ["ap_scale", "ad_scale"],
+    "1056": ["hp_stack", "tank_bruiser"],
+    "1057": ["tank_bruiser", "heal_shield_amp"],
+    "1058": ["on_hit", "ability_haste"],
+    "1060": ["vamp_sustain", "tank_bruiser"],
+    "1061": ["auto_cast", "spell_proc"],
+    "1062": ["vamp_sustain", "crit_chance", "tank_bruiser"],
+    "1063": ["vamp_sustain", "hp_stack", "tank_bruiser"],
+    "1067": ["vamp_sustain", "tank_bruiser"],
+    "1068": ["ability_haste"],
+    "1071": ["range_poke"],
+    "1072": ["heal_shield_amp", "attack_speed"],
+    "1073": ["dash_mobility", "ability_haste"],
+    "1074": ["range_poke", "ad_scale"],
+    "1076": ["heal_shield_amp", "spell_proc"],
+    "1077": ["vamp_sustain", "crit_chance"],
+    "1079": ["on_hit", "attack_speed"],
+    "1080": ["crit_chance", "tank_bruiser"],
+    "1081": ["attack_speed", "on_hit"],
+    "1084": ["ap_scale", "ad_scale"],
+    "1087": ["on_hit", "attack_speed"],
+    "1088": ["ult_combo"],
+    "1092": ["dot_burn", "crit_spell", "crit_chance"],
+    "1095": ["heal_shield_amp", "tank_bruiser"],
+    "1097": ["ap_scale"],
+    "1098": ["ability_haste"],
+    "1103": ["ability_haste"],
+    "1104": ["ap_scale"],
+    "1105": ["dash_mobility"],
+    "1112": ["ult_combo"],
+    "1113": ["range_poke", "ability_haste"],
+    "1115": ["range_poke"],
+    "1116": ["dash_mobility"],
+    "1118": ["crit_chance", "heal_shield_amp", "vamp_sustain"],
+    "1129": ["ap_scale", "on_hit"],
+    "1133": ["spell_proc", "range_poke", "dot_burn"],
+    "1134": ["melee_convert", "tank_bruiser", "vamp_sustain"],
+    "1136": ["cc_trigger", "tank_bruiser"],
+    "1138": ["vamp_sustain"],
+    "1141": ["heal_shield_amp"],
+    "1149": ["cc_trigger", "tank_bruiser"],
+    "1150": ["ability_haste"],
+    "1151": ["ability_haste"],
+    "1152": ["hp_stack", "tank_bruiser"],
+    "1154": ["ability_haste"],
+    "1156": ["ap_scale"],
+    "1170": ["range_poke"],
+    "1180": ["ap_scale", "heal_shield_amp"],
+    "1181": ["tank_bruiser"],
+    "1187": ["dash_mobility"],
+    "1194": ["ult_combo", "spell_proc"],
+    "1195": ["ad_scale", "crit_chance"],
+    "1204": ["ap_scale", "ad_scale"],
+    "1205": ["ap_scale"],
+    "1206": ["ad_scale"],
+    "1211": ["ult_combo", "ad_scale"],
+    "1214": ["ad_scale", "attack_speed"],
+    "1225": ["on_hit", "attack_speed"],
+    "1301": ["low_hp_clutch", "heal_shield_amp"],
+    "1305": ["ad_scale", "attack_speed"],
+    "1308": ["auto_cast", "spell_proc"],
+    "1310": ["ult_combo"],
+    "1311": ["ap_scale", "spell_proc"],
+    "1314": ["heal_shield_amp", "tank_bruiser"],
+    "1315": ["dash_mobility"],
+    "1318": ["low_hp_clutch", "ap_scale"],
+    "1319": ["tank_bruiser", "dot_burn"],
+    "1320": ["crit_chance", "ad_scale"],
+    "1322": ["vamp_sustain", "low_hp_clutch", "tank_bruiser"],
+    "1323": ["cc_trigger", "spell_proc"],
+    "1324": ["heal_shield_amp", "tank_bruiser"],
+    "1325": ["glass_cannon", "range_poke"],
+    "1326": ["ability_haste"],
+    "1328": ["crit_chance", "attack_speed"],
+    "1329": ["snowball_summoner", "cc_trigger"],
+    "1331": ["crit_chance"],
+    "1332": ["ability_haste"],
+    "1333": ["low_hp_clutch", "heal_shield_amp"],
+    "1336": ["crit_chance", "ad_scale"],
+    "1344": ["ult_combo", "vamp_sustain"],
+    "1347": ["dash_mobility"],
+    "1348": ["dash_mobility"],
+    "1349": ["ult_combo", "ability_haste"],
+    "1353": ["hp_stack", "tank_bruiser"],
+    "1358": ["auto_cast", "spell_proc"],
+    "1361": ["tank_bruiser", "cc_trigger"],
+    "1373": ["ap_scale", "ad_scale"],
+    "1375": ["vamp_sustain"],
+    "1379": ["vamp_sustain", "heal_shield_amp", "attack_speed"],
+    "1386": ["cc_trigger", "tank_bruiser"],
+    "1388": ["ability_haste"],
+    "1390": ["ap_scale", "spell_proc"],
+    "1392": ["snowball_summoner", "heal_shield_amp"],
+    "1401": ["vamp_sustain", "tank_bruiser"],
+    "1402": ["ap_scale", "ad_scale"],
+    "1403": ["ap_scale", "ad_scale"],
+    "1404": ["ap_scale", "ad_scale"],
+    "1413": ["ult_combo", "cc_trigger"],
+    "1415": ["heal_shield_amp", "ap_scale"],
+    "1416": ["spell_proc", "cc_trigger"],
+    "1420": ["spell_proc", "ap_scale"],
+    "1421": ["ult_combo", "cc_trigger"],
+    "1996": ["on_hit", "spell_proc"],
+    "2004": ["spell_proc"],
+    "2005": ["on_hit", "attack_speed"],
+    "2009": ["auto_cast", "attack_speed"],
+    "2010": ["auto_cast", "crit_chance"],
+    "2016": ["ap_scale", "spell_proc"],
+    "2026": ["ad_scale", "dash_mobility"],
+    "2043": ["vamp_sustain", "tank_bruiser"],
+    "2054": ["on_hit", "attack_speed"],
+    "2055": ["on_hit", "attack_speed"],
+    "2062": ["auto_cast", "spell_proc"],
+    "2064": ["dash_mobility"],
+    "2065": ["ult_combo", "cc_trigger"],
+    "2072": ["spell_proc", "ability_haste"],
+    "2073": ["vamp_sustain", "spell_proc"],
+    "2076": ["low_hp_clutch", "tank_bruiser"],
+    "2077": ["vamp_sustain", "on_hit"],
+    "2078": ["spell_proc", "auto_cast"],
+    "2083": ["heal_shield_amp"],
+    "2087": ["ap_scale", "ability_haste"],
+    "2088": ["snowball_summoner", "cc_trigger"],
+    "2091": ["attack_speed", "ad_scale"],
+    "2098": ["hp_stack"],
+    "2099": ["ult_combo"],
+    "2100": ["ability_haste"],
+    "2102": ["hp_stack", "tank_bruiser"],
+    "2103": ["range_poke", "spell_proc"],
+    "2107": ["low_hp_clutch", "tank_bruiser"],
+    "2111": ["spell_proc"],
+    "2116": ["ap_scale", "ad_scale"],
+    "2119": ["tank_bruiser", "hp_stack"],
+    "2123": ["spell_proc", "ability_haste"],
+    "2125": ["ability_haste"],
+    "2131": ["spell_proc"],
+    "2132": ["vamp_sustain", "ability_haste"],
+    "2133": ["crit_chance", "ad_scale"],
+    "2134": ["cc_trigger", "tank_bruiser"],
+    "2135": ["tank_bruiser", "hp_stack"],
+    "2136": ["on_hit", "attack_speed"],
+    "2138": ["tank_bruiser", "heal_shield_amp"],
+    "2139": ["tank_bruiser"],
+    "2140": ["vamp_sustain", "on_hit", "ad_scale"],
+    "2141": ["vamp_sustain", "on_hit", "ad_scale"],
+    "2143": ["vamp_sustain", "low_hp_clutch", "tank_bruiser"],
+    "2144": ["heal_shield_amp", "tank_bruiser"],
+    "2157": ["vamp_sustain", "low_hp_clutch", "tank_bruiser"],
+    "3004": ["vamp_sustain", "low_hp_clutch", "tank_bruiser"],
+    "3016": ["spell_proc", "attack_speed"],
+    "3025": ["heal_shield_amp", "tank_bruiser"],
+    "3048": ["auto_cast", "spell_proc"],
+    "3049": ["tank_bruiser", "cc_trigger"],
+    "3051": ["heal_shield_amp", "tank_bruiser"],
+    "3052": ["range_poke", "ad_scale"],
+    "3055": ["ability_haste"],
+    "3058": ["auto_cast", "spell_proc"],
+    "3071": ["spell_proc", "ap_scale"],
+    "3075": ["on_hit", "ad_scale"],
+    "3079": ["vamp_sustain", "low_hp_clutch", "tank_bruiser"],
+    "3086": ["on_hit", "spell_proc"],
+    "3088": ["spell_proc", "ap_scale"],
+    "3094": ["ap_scale", "spell_proc"],
+    "3116": ["cc_trigger", "tank_bruiser"],
+    "3123": ["crit_spell", "crit_chance"],
+    "3129": ["vamp_sustain", "spell_proc", "heal_shield_amp"],
+    "3131": ["low_hp_clutch", "vamp_sustain", "attack_speed"],
+    "3134": ["low_hp_clutch", "tank_bruiser"],
+    "3150": ["spell_proc", "ap_scale"],
+    "3262": ["tank_bruiser", "heal_shield_amp"],
+    "3263": ["tank_bruiser", "heal_shield_amp"],
+    "3264": ["heal_shield_amp", "tank_bruiser"],
+    "3265": ["tank_bruiser", "heal_shield_amp"]
+  },
+  "pairRules": [
+    {
+      "a": "3131",
+      "b": "1138",
+      "delta": 0.026,
+      "reason": "⚡ [屹立不倒]残血攻速叠加[渴血]全能吸血实现极限反杀"
+    },
+    {
+      "a": "3131",
+      "b": "1077",
+      "delta": 0.024,
+      "reason": "⚡ [屹立不倒]残血攻速共振[灵魂虹吸]普攻暴击吸血"
+    },
+    {
+      "a": "3131",
+      "b": "2132",
+      "delta": 0.023,
+      "reason": "⚡ [屹立不倒]残血配合[术士果汁盒]全能吸血续航拉满"
+    },
+    {
+      "a": "3131",
+      "b": "1015",
+      "delta": 0.028,
+      "reason": "⚡ [屹立不倒]残血超高吸血全额转化为[死亡之环]高额电伤"
+    },
+    {
+      "a": "3131",
+      "b": "2157",
+      "delta": 0.029,
+      "reason": "⚡ [屹立不倒]+[升级：死亡之舞]延缓爆发防止残血被秒"
+    },
+    {
+      "a": "3131",
+      "b": "3079",
+      "delta": 0.026,
+      "reason": "⚡ [屹立不倒]+[死之舞]缓伤保命兜住残血吸血窗口"
+    },
+    {
+      "a": "3131",
+      "b": "2143",
+      "delta": 0.025,
+      "reason": "⚡ [屹立不倒]+[升级：焚天]残血对拼回血双核"
+    },
+    {
+      "a": "3131",
+      "b": "2140",
+      "delta": 0.024,
+      "reason": "⚡ [屹立不倒]高攻速放大[升级：贪欲九头蛇]群吸回复"
+    },
+    {
+      "a": "3131",
+      "b": "2141",
+      "delta": 0.027,
+      "reason": "⚡ [屹立不倒]高攻速触发[终极九头蛇]爆发回血"
+    },
+    {
+      "a": "3131",
+      "b": "1020",
+      "delta": 0.028,
+      "reason": "⚡ [屹立不倒]+[黎明使者的坚决]丝血巨额回血再反打吸满"
+    },
+    {
+      "a": "3131",
+      "b": "1037",
+      "delta": 0.022,
+      "reason": "⚡ [急救用具]直接放大[屹立不倒]残血全能吸血收益"
+    },
+    {
+      "a": "3131",
+      "b": "1118",
+      "delta": 0.021,
+      "reason": "⚡ [会心治疗]使[屹立不倒]与治疗触发暴击倍增"
+    },
+    {
+      "a": "3131",
+      "b": "1141",
+      "delta": 0.019,
+      "reason": "⚡ [全心为你]治疗量增益同步放大[屹立不倒]残血回复"
+    },
+    {
+      "a": "3131",
+      "b": "2107",
+      "delta": 0.025,
+      "reason": "⚡ [濒死悟道]复活兜底衔接[屹立不倒]极速吸血翻盘"
+    },
+    {
+      "a": "3131",
+      "b": "1225",
+      "delta": 0.025,
+      "reason": "⚡ [双刀流]高频攻击完美兑现[屹立不倒]高攻速与吸血"
+    },
+    {
+      "a": "3131",
+      "b": "1079",
+      "delta": 0.023,
+      "reason": "⚡ [战争交响乐]攻速叠加与[屹立不倒]吸血形成永动"
+    },
+    {
+      "a": "3131",
+      "b": "1325",
+      "delta": -0.024,
+      "reason": "⚠ [玻璃大炮]降最大生命易被瞬秒，难以留在[屹立不倒]残血区间"
+    },
+    {
+      "a": "1015",
+      "b": "1138",
+      "delta": 0.031,
+      "reason": "⚡ [渴血]巨额吸血持续驱动[死亡之环]高频电击伤害"
+    },
+    {
+      "a": "1015",
+      "b": "1077",
+      "delta": 0.027,
+      "reason": "⚡ [灵魂虹吸]普攻暴击吸血高频触发[死亡之环]伤害"
+    },
+    {
+      "a": "1015",
+      "b": "2132",
+      "delta": 0.029,
+      "reason": "⚡ [术士果汁盒]全能吸血全额转化为[死亡之环]输出"
+    },
+    {
+      "a": "1015",
+      "b": "2073",
+      "delta": 0.025,
+      "reason": "⚡ [虹吸]技能吸血持续联动[死亡之环]电疗"
+    },
+    {
+      "a": "1015",
+      "b": "3129",
+      "delta": 0.028,
+      "reason": "⚡ [吸元秘术]吸血回复直接转化[死亡之环]范围伤害"
+    },
+    {
+      "a": "1015",
+      "b": "1118",
+      "delta": 0.028,
+      "reason": "⚡ [会心治疗]治疗暴击让[死亡之环]伤害同步暴涨"
+    },
+    {
+      "a": "1015",
+      "b": "1037",
+      "delta": 0.026,
+      "reason": "⚡ [急救用具]强化治疗护盾大幅抬高[死亡之环]转化伤"
+    },
+    {
+      "a": "1015",
+      "b": "1020",
+      "delta": 0.027,
+      "reason": "⚡ [黎明使者的坚决]瞬间巨量回血引爆[死亡之环]斩杀"
+    },
+    {
+      "a": "1015",
+      "b": "1060",
+      "delta": 0.024,
+      "reason": "⚡ [海洋龙魂]持续脱战/受击回血不断触发[死亡之环]"
+    },
+    {
+      "a": "1015",
+      "b": "1141",
+      "delta": 0.026,
+      "reason": "⚡ [全心为你]大幅拉升回复量从而放大[死亡之环]输出"
+    },
+    {
+      "a": "1045",
+      "b": "1133",
+      "delta": 0.034,
+      "reason": "⚡ 与[炼狱导管]触发灼烧减CD循环"
+    },
+    {
+      "a": "1045",
+      "b": "1092",
+      "delta": 0.029,
+      "reason": "⚡ 灼烧持续伤害全额享受[易损]暴击"
+    },
+    {
+      "a": "1133",
+      "b": "1092",
+      "delta": 0.018,
+      "reason": "⚡ 魔弹与持续伤害双段触发暴击"
+    },
+    {
+      "a": "1045",
+      "b": "1390",
+      "delta": 0.019,
+      "reason": "⚡ 技能高频刷新加速[超凡邪恶]叠法强"
+    },
+    {
+      "a": "1048",
+      "b": "1047",
+      "delta": 0.028,
+      "reason": "⚡ [珠光护手]技能暴击吃满暴击率加成"
+    },
+    {
+      "a": "1048",
+      "b": "1328",
+      "delta": 0.022,
+      "reason": "⚡ 暴击率叠加放大[珠光护手]技能暴击期望"
+    },
+    {
+      "a": "1048",
+      "b": "1092",
+      "delta": 0.025,
+      "reason": "⚡ 技能+DOT+装备全维度暴击共振"
+    },
+    {
+      "a": "3123",
+      "b": "1048",
+      "delta": 0.027,
+      "reason": "⚡ [珠光手镯]+[珠光护手]技能暴击几率与暴伤双重拉满"
+    },
+    {
+      "a": "1152",
+      "b": "1353",
+      "delta": 0.027,
+      "reason": "⚡ [钢化你心]+[坦克引擎]双生命值乘区爆炸成长"
+    },
+    {
+      "a": "1152",
+      "b": "1041",
+      "delta": 0.025,
+      "reason": "⚡ [歌利亚巨人]百分比生命加成放大心钢收益"
+    },
+    {
+      "a": "1018",
+      "b": "1323",
+      "delta": 0.024,
+      "reason": "⚡ 强控触发[巨像的勇气]护盾与[残忍]彗星"
+    },
+    {
+      "a": "1058",
+      "b": "1225",
+      "delta": 0.031,
+      "reason": "⚡ [双刀流]高频普攻使[秘术冲拳]极速刷CD"
+    },
+    {
+      "a": "1029",
+      "b": "1058",
+      "delta": 0.027,
+      "reason": "⚡ 技能附带攻击特效联动[秘术冲拳]减CD"
+    },
+    {
+      "a": "3086",
+      "b": "1029",
+      "delta": 0.03,
+      "reason": "⚡ [虚幻武器]与[小蜜蜂！！！]特效双触发伤害炸裂"
+    },
+    {
+      "a": "3086",
+      "b": "1058",
+      "delta": 0.026,
+      "reason": "⚡ [小蜜蜂！！！]附带攻击特效触发[秘术冲拳]急速减CD"
+    },
+    {
+      "a": "3086",
+      "b": "3048",
+      "delta": 0.024,
+      "reason": "⚡ 蜂群体系双蜜蜂联动群体持续消耗与减速"
+    },
+    {
+      "a": "3086",
+      "b": "3058",
+      "delta": 0.022,
+      "reason": "⚡ 蜂群体系双蜜蜂协同加速蜂巢引爆"
+    },
+    {
+      "a": "1088",
+      "b": "1011",
+      "delta": 0.028,
+      "reason": "⚡ [终极刷新]大招二连配[你摸不到]双段开大无敌进场"
+    },
+    {
+      "a": "1088",
+      "b": "1349",
+      "delta": 0.024,
+      "reason": "⚡ [终极唤醒]全技能回转叠加[终极刷新]双大招连发"
+    },
+    {
+      "a": "1329",
+      "b": "1392",
+      "delta": 0.025,
+      "reason": "⚡ [史上最大雪球]+[神圣雪球]雪球伤害范围与机制双重强化"
+    },
+    {
+      "a": "1329",
+      "b": "2088",
+      "delta": 0.022,
+      "reason": "⚡ [史上最大雪球]+[下雪天]全雪球冷却与强度拉满"
+    },
+    {
+      "a": "1134",
+      "b": "1170",
+      "delta": -0.032,
+      "reason": "⚠ [亮出你的剑]转近战与射程海克斯机制冲突"
+    },
+    {
+      "a": "1134",
+      "b": "1071",
+      "delta": -0.035,
+      "reason": "⚠ [亮出你的剑]转近战与[更万用的瞄准镜]冲突"
+    },
+    {
+      "a": "1134",
+      "b": "1115",
+      "delta": -0.042,
+      "reason": "⚠ [亮出你的剑]转近战导致棱彩射程收益浪费"
+    },
+    {
+      "a": "1134",
+      "b": "1113",
+      "delta": -0.026,
+      "reason": "⚠ 近战形态难以触发[老练狙神]超远距减CD"
+    },
+    {
+      "a": "1134",
+      "b": "1133",
+      "delta": -0.025,
+      "reason": "⚠ 近战距离会大幅削弱[魔法飞弹]距离增伤"
+    },
+    {
+      "a": "1325",
+      "b": "1152",
+      "delta": -0.032,
+      "reason": "⚠ [玻璃大炮]降最大生命值严重反噬[钢化你心]心钢叠血"
+    },
+    {
+      "a": "1325",
+      "b": "1353",
+      "delta": -0.028,
+      "reason": "⚠ [玻璃大炮]削减身板与[坦克引擎]叠血定位冲突"
+    },
+    {
+      "a": "1325",
+      "b": "1041",
+      "delta": -0.028,
+      "reason": "⚠ [玻璃大炮]砍掉血量上限削弱[歌利亚巨人]体系收益"
+    }
+  ],
+  "tagMatrix": [
+    { "tagA": "low_hp_clutch", "tagB": "vamp_sustain", "delta": 0.018, "reason": "残血爆发/保命与吸血续航形成极限反杀循环" },
+    { "tagA": "vamp_sustain", "tagB": "vamp_sustain", "delta": 0.015, "reason": "双重吸血续航叠加大幅抬高持续作战门槛" },
+    { "tagA": "vamp_sustain", "tagB": "heal_to_dmg", "delta": 0.022, "reason": "吸血治疗效果直接转化为额外魔法输出" },
+    { "tagA": "vamp_sustain", "tagB": "heal_shield_amp", "delta": 0.016, "reason": "治疗护盾强度等比例放大吸血回复量" },
+    { "tagA": "vamp_sustain", "tagB": "attack_speed", "delta": 0.013, "reason": "高攻速高频出手显著加速吸血回复频率" },
+    { "tagA": "vamp_sustain", "tagB": "tank_bruiser", "delta": 0.011, "reason": "双抗/坦度提高每点吸血的实际有效生命值" },
+    { "tagA": "low_hp_clutch", "tagB": "heal_shield_amp", "delta": 0.014, "reason": "濒死护盾/增疗保住残血输出窗口" },
+    { "tagA": "low_hp_clutch", "tagB": "tank_bruiser", "delta": 0.012, "reason": "战士坦度支撑残血对拼容错率" },
+    { "tagA": "heal_shield_amp", "tagB": "heal_to_dmg", "delta": 0.02, "reason": "治疗强度增益直接乘算放大回血转伤" },
+    { "tagA": "heal_shield_amp", "tagB": "heal_shield_amp", "delta": 0.012, "reason": "护盾与治疗强度叠加保排/续航质变" },
+    { "tagA": "dot_burn", "tagB": "spell_proc", "delta": 0.012, "reason": "持续灼烧与技能触发类符文互相激活" },
+    { "tagA": "dot_burn", "tagB": "ability_haste", "delta": 0.009, "reason": "技能急速提升持续灼烧与DOT覆盖率" },
+    { "tagA": "crit_spell", "tagB": "crit_chance", "delta": 0.015, "reason": "技能暴击与暴击几率协同放大" },
+    { "tagA": "crit_chance", "tagB": "crit_chance", "delta": 0.011, "reason": "暴击几率/暴伤词条叠满产生质变" },
+    { "tagA": "crit_chance", "tagB": "attack_speed", "delta": 0.01, "reason": "攻速暴击双乘区协同拉高普攻DPS" },
+    { "tagA": "on_hit", "tagB": "attack_speed", "delta": 0.014, "reason": "高攻速倍数放大攻击特效触发频率" },
+    { "tagA": "on_hit", "tagB": "on_hit", "delta": 0.012, "reason": "多重攻击特效同屏高频联动触发" },
+    { "tagA": "on_hit", "tagB": "spell_proc", "delta": 0.01, "reason": "技能与普攻特效双向传导触发" },
+    { "tagA": "hp_stack", "tagB": "tank_bruiser", "delta": 0.012, "reason": "坦度抗性与生命值叠层体系互相放大" },
+    { "tagA": "hp_stack", "tagB": "hp_stack", "delta": 0.014, "reason": "百分比与固定叠血乘区叠加爆炸成长" },
+    { "tagA": "cc_trigger", "tagB": "tank_bruiser", "delta": 0.011, "reason": "前排贴身肉搏高频打出控制触发收益" },
+    { "tagA": "cc_trigger", "tagB": "spell_proc", "delta": 0.011, "reason": "控制命中同步衔接技能追加伤害" },
+    { "tagA": "cc_trigger", "tagB": "vamp_sustain", "delta": 0.009, "reason": "控制留人创造安全吸血续航空间" },
+    { "tagA": "dash_mobility", "tagB": "ability_haste", "delta": 0.01, "reason": "高急速显著增加位移拉扯频率" },
+    { "tagA": "dash_mobility", "tagB": "on_hit", "delta": 0.009, "reason": "高频位移触发攻击特效追击收割" },
+    { "tagA": "ult_combo", "tagB": "ability_haste", "delta": 0.01, "reason": "高急速压缩大招真空期放大开大收益" },
+    { "tagA": "ult_combo", "tagB": "ult_combo", "delta": 0.012, "reason": "双大招机制/刷新叠加形成团战毁灭节奏" },
+    { "tagA": "snowball_summoner", "tagB": "dash_mobility", "delta": 0.011, "reason": "雪球开团与位移机动性无缝衔接" },
+    { "tagA": "snowball_summoner", "tagB": "snowball_summoner", "delta": 0.013, "reason": "雪球体系双强化打出高额开团收益" },
+    { "tagA": "auto_cast", "tagB": "ability_haste", "delta": 0.01, "reason": "技能急速同步缩短自动施法冷却" },
+    { "tagA": "auto_cast", "tagB": "spell_proc", "delta": 0.011, "reason": "自动施法高频率触发技能附带效果" },
+    { "tagA": "spell_proc", "tagB": "ability_haste", "delta": 0.009, "reason": "高技能急速加速技能特效触发频率" },
+    { "tagA": "ability_haste", "tagB": "ability_haste", "delta": 0.007, "reason": "技能急速叠加（含高急速边际递减平滑）" },
+    { "tagA": "melee_convert", "tagB": "range_poke", "delta": -0.028, "reason": "近战转换与远程射程强化存在机制冲突" },
+    { "tagA": "glass_cannon", "tagB": "tank_bruiser", "delta": -0.024, "reason": "玻璃大炮降血量削弱重装/坦克站场能力" },
+    { "tagA": "glass_cannon", "tagB": "hp_stack", "delta": -0.026, "reason": "玻璃大炮大幅压缩叠血乘区上限" },
+    { "tagA": "glass_cannon", "tagB": "low_hp_clutch", "delta": -0.022, "reason": "脆身板难以承受爆发触发残血反打区间" }
+  ]
+}

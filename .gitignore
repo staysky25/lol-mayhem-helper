@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+out/
+dist/
+release/
+
+# Logs & temporary files
+*.log
+.tmp_*
+npm-debug.log*
+yarn-error.log*
+
+# Local environment & secrets
+.env
+.env.*
+*.local.json
+*.pem
+*.key
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

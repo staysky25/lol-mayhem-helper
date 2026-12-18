@@ -1,0 +1,129 @@
+{
+ "bands": true,
+ "files": {
+  "augments.json": {
+   "sha256": "51c487b33dda8e59954720df759a968465291a90149a1f898fe99ac88e111a78",
+   "size": 14973
+  },
+  "bands/casual/hero_augments.json": {
+   "sha256": "0463120bdfb2a37a5934598258e885ce4ec560ec7910e657ad074dbc202222fc",
+   "size": 2399232
+  },
+  "bands/casual/hero_spells.json": {
+   "sha256": "1f3bf24b4f19ab61e29fc339342f93f5842093aad532243c6c2b8fc8ff2cf631",
+   "size": 406121
+  },
+  "bands/casual/heroes.json": {
+   "sha256": "f673c65594aadb3889b23133ad97754ceb138c97c36b0436bdd61649da05bea5",
+   "size": 31979
+  },
+  "bands/high/hero_augments.json": {
+   "sha256": "2b48e91f88a78823efd147993000e8653e8ea016bfb33fc52ce56cf727bff282",
+   "size": 2310055
+  },
+  "bands/high/hero_spells.json": {
+   "sha256": "da8bf060f068f9bc9d64dc3ad389f97daaa6b13a04ba3dc7aeae88c1fb396881",
+   "size": 224649
+  },
+  "bands/high/heroes.json": {
+   "sha256": "9b5cce6bf230d7b1176d6f47a6c1d1bd5c5da7d59e6c723e0be96046b4d341d4",
+   "size": 31705
+  },
+  "bands/mid/hero_augments.json": {
+   "sha256": "e7adfe6d29e84ed0241460f839b6a3e5d47fd726ecff3f3a8a58796b60b399c2",
+   "size": 2387571
+  },
+  "bands/mid/hero_spells.json": {
+   "sha256": "8aab798ba9dd2429d7e09e71caa8d862fc53421a4dad365474498c0abee539d5",
+   "size": 342147
+  },
+  "bands/mid/heroes.json": {
+   "sha256": "ba82ab3b9876e34fe746b714ec43c472675cf6427dabe1734d7d1bb656ea10ba",
+   "size": 31962
+  },
+  "bands/top/hero_augments.json": {
+   "sha256": "2b48e91f88a78823efd147993000e8653e8ea016bfb33fc52ce56cf727bff282",
+   "size": 2310055
+  },
+  "bands/top/hero_spells.json": {
+   "sha256": "da8bf060f068f9bc9d64dc3ad389f97daaa6b13a04ba3dc7aeae88c1fb396881",
+   "size": 224649
+  },
+  "bands/top/heroes.json": {
+   "sha256": "9b5cce6bf230d7b1176d6f47a6c1d1bd5c5da7d59e6c723e0be96046b4d341d4",
+   "size": 31705
+  },
+  "core_builds.json": {
+   "sha256": "630051beb7ee4fd4296d9601cbcf34a8adf7513d05338205ef7590a3b4c0d9e1",
+   "size": 95293
+  },
+  "equipment_heroes.json": {
+   "sha256": "7bc2341b859a45e25ee1e070ff3d38e18021a5a170fb43594a30e1299c542745",
+   "size": 16737
+  },
+  "equipment_recommendation_heroes.json": {
+   "sha256": "aa98d1e36c5179ff3e7d94e50a2825dc5dc380a3f913df426a79f0ac40c8cd60",
+   "size": 16682
+  },
+  "hero_augment_items.json": {
+   "sha256": "66b09815e1848778d51c179ffd4694c0724838347ed9bb62af7615b805de0366",
+   "size": 132812
+  },
+  "hero_augments.json": {
+   "sha256": "3c4a9315a859756f5fbf58ece220f65559af2505830fa7cbd2c8d61ac3e4f222",
+   "size": 2462188
+  },
+  "hero_item_holdings.json": {
+   "sha256": "495d2a4e22f8310c917a016edeb0c3de52d58f5d2f22f5a4d4fffcd23207f223",
+   "size": 3211411
+  },
+  "hero_item_recommendations.json": {
+   "sha256": "e289ca6d07699c7423475be6d16189b58eddaa13f309246dd9c49aaf597cade0",
+   "size": 1776869
+  },
+  "hero_items.json": {
+   "sha256": "e289ca6d07699c7423475be6d16189b58eddaa13f309246dd9c49aaf597cade0",
+   "size": 1776869
+  },
+  "hero_items_raw.json": {
+   "sha256": "53b5254ee0a7eec948820ccebeae4dfaeb1c6289f20ae016ea07025d10d75008",
+   "size": 1790174
+  },
+  "hero_spells.json": {
+   "sha256": "c35036462af316138f1187d2fcdce645d94c380df1135525ce98286f1be79a41",
+   "size": 439371
+  },
+  "heroes.json": {
+   "sha256": "875c361417b801cd5a36cdbbf9d5f2dc1cd3cf263d0cd911d875acdac3f22888",
+   "size": 32101
+  },
+  "item_metadata.json": {
+   "sha256": "c80d2ab69e70e5b69b209903c1fabe277209bf0df7de741ff21344d8ed6861af",
+   "size": 60862
+  },
+  "meta.json": {
+   "sha256": "d3bdffa40a1ac2faa7f25ba4a465bda53ab832dc8868816680199437a721893b",
+   "size": 11558
+  }
+ },
+ "matches": 15664661,
+ "matches_detail": {
+  "collected": 16258925,
+  "excluded": 594264,
+  "valid": 15664661,
+  "validity_rule": "对局时长240至14400秒、截止前正常结束（GameComplete）、非私人对局；10名不同真人、无电脑、两队各5人且队内胜负一致，共5胜5负；数据不全的对局不计"
+ },
+ "mode": "normal",
+ "mode_label": "常规",
+ "patch": "16.24",
+ "path": "patches/16.24/normal",
+ "schema_version": 1,
+ "seq": 27,
+ "snapshot_at": "2026-12-13T11:00:00+08:00",
+ "window": {
+  "end_exclusive": "2026-12-13T11:00:00+08:00",
+  "periods": null,
+  "start": "2026-12-10T05:28:51.401+08:00",
+  "time_field": "北京时间，以开局及结束时间限定。"
+ }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "lol-mayhem-helper",
+  "version": "0.1.0",
+  "description": "LOL 海克斯大乱斗助手 (ARAM: Mayhem) — TypeScript 纯外部只读桌面助手",
+  "main": "./out/main/index.js",
+  "author": "LOL Mayhem Helper",
+  "license": "MIT",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "dist:win": "electron-vite build && electron-builder --win"
+  },
+  "dependencies": {
+    "koffi": "^2.10.0",
+    "onnxruntime-node": "^1.21.0",
+    "ws": "^8.18.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@types/react": "^18.3.20",
+    "@types/react-dom": "^18.3.6",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-react": "^4.4.1",
+    "autoprefixer": "^10.4.21",
+    "electron": "^35.2.0",
+    "electron-builder": "^26.0.12",
+    "electron-vite": "^3.1.0",
+    "postcss": "^8.5.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.3",
+    "vite": "^6.2.6",
+    "vitest": "^3.1.2"
+  }
+}

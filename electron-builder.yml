@@ -1,0 +1,28 @@
+appId: com.lolmayhem.helper
+productName: LOL海克斯大乱斗助手
+directories:
+  buildResources: build
+  output: dist
+files:
+  - "out/**"
+  - "!node_modules/**/*"
+  - "node_modules/koffi/**"
+  - "node_modules/onnxruntime-node/**"
+  - "node_modules/ws/**"
+asarUnpack:
+  - "**/node_modules/koffi/**"
+  - "**/node_modules/onnxruntime-node/**"
+extraResources:
+  - from: resources
+    to: resources
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  requestedExecutionLevel: requireAdministrator
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true

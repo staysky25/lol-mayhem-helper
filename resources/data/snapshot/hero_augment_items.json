@@ -1,0 +1,7054 @@
+{
+ "1": {
+  "3081": {
+   "baseline": {
+    "games": 346299,
+    "wins": 172121
+   },
+   "items": [
+    {
+     "control": {
+      "games": 239833,
+      "wins": 118000
+     },
+     "games": 5186,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 23317,
+     "wins": 2745
+    },
+    {
+     "control": {
+      "games": 239833,
+      "wins": 118000
+     },
+     "games": 3328,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 23317,
+     "wins": 1703
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 23317
+  }
+ },
+ "10": {
+  "3081": {
+   "baseline": {
+    "games": 1021513,
+    "wins": 567103
+   },
+   "items": [
+    {
+     "control": {
+      "games": 383889,
+      "wins": 220341
+     },
+     "games": 2741,
+     "item": "3146",
+     "low_sample": true,
+     "name": "海克斯科技枪刃",
+     "style": "AP",
+     "style_holders": 51931,
+     "wins": 1633
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 121288
+  }
+ },
+ "101": {
+  "3081": {
+   "baseline": {
+    "games": 1070898,
+    "wins": 529960
+   },
+   "items": [
+    {
+     "control": {
+      "games": 735349,
+      "wins": 363090
+     },
+     "games": 17743,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 84234,
+     "wins": 9405
+    },
+    {
+     "control": {
+      "games": 735349,
+      "wins": 363090
+     },
+     "games": 16058,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 84234,
+     "wins": 8275
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 84234
+  }
+ },
+ "102": {
+  "3081": {
+   "baseline": {
+    "games": 540397,
+    "wins": 284883
+   },
+   "items": [
+    {
+     "control": {
+      "games": 338392,
+      "wins": 174860
+     },
+     "games": 4655,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 28621,
+     "wins": 2662
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 28621
+  }
+ },
+ "103": {
+  "3081": {
+   "baseline": {
+    "games": 1003198,
+    "wins": 519794
+   },
+   "items": [
+    {
+     "control": {
+      "games": 684578,
+      "wins": 351840
+     },
+     "games": 23738,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 93112,
+     "wins": 13119
+    },
+    {
+     "control": {
+      "games": 684578,
+      "wins": 351840
+     },
+     "games": 16687,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 93112,
+     "wins": 8923
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 93112
+  }
+ },
+ "104": {
+  "3081": {
+   "baseline": {
+    "games": 1843169,
+    "wins": 941432
+   },
+   "items": [
+    {
+     "control": {
+      "games": 899960,
+      "wins": 433142
+     },
+     "games": 45012,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 164180,
+     "wins": 27570
+    },
+    {
+     "control": {
+      "games": 899960,
+      "wins": 433142
+     },
+     "games": 6032,
+     "item": "6695",
+     "low_sample": false,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 164180,
+     "wins": 3334
+    },
+    {
+     "control": {
+      "games": 899960,
+      "wins": 433142
+     },
+     "games": 6728,
+     "item": "3036",
+     "low_sample": false,
+     "name": "多米尼克领主的致意",
+     "style": "不拆",
+     "style_holders": 164180,
+     "wins": 3617
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 164180
+  }
+ },
+ "105": {
+  "3081": {
+   "baseline": {
+    "games": 1340112,
+    "wins": 668332
+   },
+   "items": [
+    {
+     "control": {
+      "games": 893224,
+      "wins": 442060
+     },
+     "games": 18479,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 105569,
+     "wins": 9791
+    },
+    {
+     "control": {
+      "games": 893224,
+      "wins": 442060
+     },
+     "games": 22412,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 105569,
+     "wins": 11732
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 105569
+  }
+ },
+ "106": {
+  "3081": {
+   "baseline": {
+    "games": 1182897,
+    "wins": 611380
+   },
+   "items": [
+    {
+     "control": {
+      "games": 795343,
+      "wins": 410426
+     },
+     "games": 2539,
+     "item": "3146",
+     "low_sample": true,
+     "name": "海克斯科技枪刃",
+     "style": "不拆",
+     "style_holders": 58813,
+     "wins": 1461
+    },
+    {
+     "control": {
+      "games": 795343,
+      "wins": 410426
+     },
+     "games": 8667,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 58813,
+     "wins": 4793
+    },
+    {
+     "control": {
+      "games": 795343,
+      "wins": 410426
+     },
+     "games": 9406,
+     "item": "3087",
+     "low_sample": false,
+     "name": "斯塔缇克电刃",
+     "style": "不拆",
+     "style_holders": 58813,
+     "wins": 5050
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 58813
+  }
+ },
+ "107": {
+  "3081": {
+   "baseline": {
+    "games": 952707,
+    "wins": 475901
+   },
+   "items": [
+    {
+     "control": {
+      "games": 528157,
+      "wins": 263170
+     },
+     "games": 34154,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 103310,
+     "wins": 19389
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 103310
+  }
+ },
+ "11": {
+  "3081": {
+   "baseline": {
+    "games": 1721620,
+    "wins": 921942
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1118174,
+      "wins": 595209
+     },
+     "games": 46299,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 140703,
+     "wins": 28909
+    },
+    {
+     "control": {
+      "games": 1118174,
+      "wins": 595209
+     },
+     "games": 24789,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 140703,
+     "wins": 14937
+    },
+    {
+     "control": {
+      "games": 1118174,
+      "wins": 595209
+     },
+     "games": 20091,
+     "item": "6676",
+     "low_sample": false,
+     "name": "收集者",
+     "style": "不拆",
+     "style_holders": 140703,
+     "wins": 11417
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 140703
+  }
+ },
+ "110": {
+  "3081": {
+   "baseline": {
+    "games": 1629545,
+    "wins": 778334
+   },
+   "items": [
+    {
+     "control": {
+      "games": 898897,
+      "wins": 422281
+     },
+     "games": 19881,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "AD",
+     "style_holders": 99161,
+     "wins": 11518
+    },
+    {
+     "control": {
+      "games": 898897,
+      "wins": 422281
+     },
+     "games": 11112,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "AD",
+     "style_holders": 99161,
+     "wins": 6015
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 123968
+  }
+ },
+ "111": {
+  "3081": {
+   "baseline": {
+    "games": 876972,
+    "wins": 438131
+   },
+   "items": [
+    {
+     "control": {
+      "games": 511388,
+      "wins": 249983
+     },
+     "games": 13467,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 25827,
+     "wins": 6561
+    },
+    {
+     "control": {
+      "games": 511388,
+      "wins": 249983
+     },
+     "games": 2833,
+     "item": "6665",
+     "low_sample": true,
+     "name": "千变者贾修",
+     "style": "不拆",
+     "style_holders": 25827,
+     "wins": 1368
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 25827
+  }
+ },
+ "112": {
+  "3081": {
+   "baseline": {
+    "games": 814859,
+    "wins": 428425
+   },
+   "items": [
+    {
+     "control": {
+      "games": 529015,
+      "wins": 277329
+     },
+     "games": 18762,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 68720,
+     "wins": 10871
+    },
+    {
+     "control": {
+      "games": 529015,
+      "wins": 277329
+     },
+     "games": 10735,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 68720,
+     "wins": 5895
+    },
+    {
+     "control": {
+      "games": 529015,
+      "wins": 277329
+     },
+     "games": 2584,
+     "item": "3135",
+     "low_sample": true,
+     "name": "虚空之杖",
+     "style": "不拆",
+     "style_holders": 68720,
+     "wins": 1401
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 68720
+  }
+ },
+ "113": {
+  "3081": {
+   "baseline": {
+    "games": 460507,
+    "wins": 222497
+   },
+   "items": [
+    {
+     "control": {
+      "games": 271624,
+      "wins": 126774
+     },
+     "games": 6967,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 12795,
+     "wins": 3418
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 12795
+  }
+ },
+ "114": {
+  "3081": {
+   "baseline": {
+    "games": 1033245,
+    "wins": 581322
+   },
+   "items": [
+    {
+     "control": {
+      "games": 612870,
+      "wins": 344512
+     },
+     "games": 45492,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 83687,
+     "wins": 29064
+    },
+    {
+     "control": {
+      "games": 612870,
+      "wins": 344512
+     },
+     "games": 8760,
+     "item": "3074",
+     "low_sample": false,
+     "name": "贪欲九头蛇",
+     "style": "不拆",
+     "style_holders": 83687,
+     "wins": 5300
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 83687
+  }
+ },
+ "115": {
+  "3081": {
+   "baseline": {
+    "games": 1080880,
+    "wins": 536544
+   },
+   "items": [
+    {
+     "control": {
+      "games": 823014,
+      "wins": 408291
+     },
+     "games": 12701,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 74712,
+     "wins": 6620
+    },
+    {
+     "control": {
+      "games": 823014,
+      "wins": 408291
+     },
+     "games": 3653,
+     "item": "3135",
+     "low_sample": false,
+     "name": "虚空之杖",
+     "style": "不拆",
+     "style_holders": 74712,
+     "wins": 1824
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 74712
+  }
+ },
+ "117": {
+  "3081": {
+   "baseline": {
+    "games": 250422,
+    "wins": 123441
+   },
+   "items": [
+    {
+     "control": {
+      "games": 223522,
+      "wins": 110891
+     },
+     "games": 3560,
+     "item": "6621",
+     "low_sample": false,
+     "name": "黎明核心",
+     "style": "不拆",
+     "style_holders": 7263,
+     "wins": 1821
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 7263
+  }
+ },
+ "119": {
+  "3081": {
+   "baseline": {
+    "games": 1670654,
+    "wins": 856293
+   },
+   "items": [
+    {
+     "control": {
+      "games": 500705,
+      "wins": 242610
+     },
+     "games": 25005,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 196432,
+     "wins": 14326
+    },
+    {
+     "control": {
+      "games": 500705,
+      "wins": 242610
+     },
+     "games": 4922,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 196432,
+     "wins": 2722
+    },
+    {
+     "control": {
+      "games": 500705,
+      "wins": 242610
+     },
+     "games": 5984,
+     "item": "6695",
+     "low_sample": false,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 196432,
+     "wins": 3278
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 196432
+  }
+ },
+ "12": {
+  "3081": {
+   "baseline": {
+    "games": 877200,
+    "wins": 457553
+   },
+   "items": [
+    {
+     "control": {
+      "games": 577790,
+      "wins": 298762
+     },
+     "games": 9650,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 23757,
+     "wins": 5052
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 23757
+  }
+ },
+ "120": {
+  "3081": {
+   "baseline": {
+    "games": 1350687,
+    "wins": 649260
+   },
+   "items": [
+    {
+     "control": {
+      "games": 960025,
+      "wins": 468393
+     },
+     "games": 74616,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 108581,
+     "wins": 39924
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 108581
+  }
+ },
+ "121": {
+  "3081": {
+   "baseline": {
+    "games": 952778,
+    "wins": 462371
+   },
+   "items": [
+    {
+     "control": {
+      "games": 600287,
+      "wins": 287577
+     },
+     "games": 48381,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 136797,
+     "wins": 28888
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 136797
+  }
+ },
+ "122": {
+  "3081": {
+   "baseline": {
+    "games": 1189520,
+    "wins": 590310
+   },
+   "items": [
+    {
+     "control": {
+      "games": 681795,
+      "wins": 331044
+     },
+     "games": 35205,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 91404,
+     "wins": 19349
+    },
+    {
+     "control": {
+      "games": 681795,
+      "wins": 331044
+     },
+     "games": 15059,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 91404,
+     "wins": 7930
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 91404
+  }
+ },
+ "126": {
+  "3081": {
+   "baseline": {
+    "games": 1491735,
+    "wins": 719863
+   },
+   "items": [
+    {
+     "control": {
+      "games": 846061,
+      "wins": 410555
+     },
+     "games": 40492,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 142564,
+     "wins": 22945
+    },
+    {
+     "control": {
+      "games": 846061,
+      "wins": 410555
+     },
+     "games": 13780,
+     "item": "6695",
+     "low_sample": false,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 142564,
+     "wins": 7052
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 142564
+  }
+ },
+ "127": {
+  "3081": {
+   "baseline": {
+    "games": 531389,
+    "wins": 253757
+   },
+   "items": [
+    {
+     "control": {
+      "games": 361410,
+      "wins": 170165
+     },
+     "games": 7059,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 35525,
+     "wins": 3713
+    },
+    {
+     "control": {
+      "games": 361410,
+      "wins": 170165
+     },
+     "games": 6624,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 35525,
+     "wins": 3395
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 35525
+  }
+ },
+ "13": {
+  "3081": {
+   "baseline": {
+    "games": 1540524,
+    "wins": 836298
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1225683,
+      "wins": 665897
+     },
+     "games": 88388,
+     "item": "6657",
+     "low_sample": false,
+     "name": "时光之杖",
+     "style": "不拆",
+     "style_holders": 150292,
+     "wins": 52860
+    },
+    {
+     "control": {
+      "games": 1225683,
+      "wins": 665897
+     },
+     "games": 3936,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 150292,
+     "wins": 2101
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 150292
+  }
+ },
+ "131": {
+  "3081": {
+   "baseline": {
+    "games": 472695,
+    "wins": 223140
+   },
+   "items": [
+    {
+     "control": {
+      "games": 312167,
+      "wins": 144642
+     },
+     "games": 7783,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 30895,
+     "wins": 3959
+    },
+    {
+     "control": {
+      "games": 312167,
+      "wins": 144642
+     },
+     "games": 4380,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 30895,
+     "wins": 2047
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 30895
+  }
+ },
+ "133": {
+  "3081": {
+   "baseline": {
+    "games": 383671,
+    "wins": 178290
+   },
+   "items": [
+    {
+     "control": {
+      "games": 232972,
+      "wins": 106517
+     },
+     "games": 5826,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 29609,
+     "wins": 3350
+    },
+    {
+     "control": {
+      "games": 232972,
+      "wins": 106517
+     },
+     "games": 2537,
+     "item": "2517",
+     "low_sample": true,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 29609,
+     "wins": 1370
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 29609
+  }
+ },
+ "134": {
+  "3081": {
+   "baseline": {
+    "games": 797302,
+    "wins": 405512
+   },
+   "items": [
+    {
+     "control": {
+      "games": 499949,
+      "wins": 252889
+     },
+     "games": 21967,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 76587,
+     "wins": 11882
+    },
+    {
+     "control": {
+      "games": 499949,
+      "wins": 252889
+     },
+     "games": 3005,
+     "item": "3137",
+     "low_sample": false,
+     "name": "蜕生",
+     "style": "不拆",
+     "style_holders": 76587,
+     "wins": 1562
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 76587
+  }
+ },
+ "136": {
+  "3081": {
+   "baseline": {
+    "games": 1573551,
+    "wins": 807265
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1183608,
+      "wins": 611374
+     },
+     "games": 5223,
+     "item": "6653",
+     "low_sample": false,
+     "name": "兰德里的折磨",
+     "style": "不拆",
+     "style_holders": 206161,
+     "wins": 2854
+    },
+    {
+     "control": {
+      "games": 1183608,
+      "wins": 611374
+     },
+     "games": 20168,
+     "item": "3116",
+     "low_sample": false,
+     "name": "瑞莱的冰晶节杖",
+     "style": "不拆",
+     "style_holders": 206161,
+     "wins": 10837
+    },
+    {
+     "control": {
+      "games": 1183608,
+      "wins": 611374
+     },
+     "games": 13589,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 206161,
+     "wins": 7121
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 206161
+  }
+ },
+ "14": {
+  "3081": {
+   "baseline": {
+    "games": 764174,
+    "wins": 381641
+   },
+   "items": [
+    {
+     "control": {
+      "games": 421746,
+      "wins": 200702
+     },
+     "games": 16523,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 31707,
+     "wins": 8131
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 31707
+  }
+ },
+ "141": {
+  "3081": {
+   "baseline": {
+    "games": 1098502,
+    "wins": 577666
+   },
+   "items": [
+    {
+     "control": {
+      "games": 733311,
+      "wins": 386676
+     },
+     "games": 56679,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 113156,
+     "wins": 33441
+    },
+    {
+     "control": {
+      "games": 733311,
+      "wins": 386676
+     },
+     "games": 2812,
+     "item": "6695",
+     "low_sample": true,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 113156,
+     "wins": 1590
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 113156
+  }
+ },
+ "142": {
+  "3081": {
+   "baseline": {
+    "games": 359927,
+    "wins": 172940
+   },
+   "items": [
+    {
+     "control": {
+      "games": 232285,
+      "wins": 111212
+     },
+     "games": 7267,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 24866,
+     "wins": 3744
+    },
+    {
+     "control": {
+      "games": 232285,
+      "wins": 111212
+     },
+     "games": 4367,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 24866,
+     "wins": 2139
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 24866
+  }
+ },
+ "143": {
+  "3081": {
+   "baseline": {
+    "games": 652536,
+    "wins": 327995
+   },
+   "items": [
+    {
+     "control": {
+      "games": 523738,
+      "wins": 264201
+     },
+     "games": 5555,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 40974,
+     "wins": 2937
+    },
+    {
+     "control": {
+      "games": 523738,
+      "wins": 264201
+     },
+     "games": 4480,
+     "item": "3137",
+     "low_sample": false,
+     "name": "蜕生",
+     "style": "不拆",
+     "style_holders": 40974,
+     "wins": 2265
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 40974
+  }
+ },
+ "145": {
+  "3081": {
+   "baseline": {
+    "games": 2128588,
+    "wins": 1025958
+   },
+   "items": [
+    {
+     "control": {
+      "games": 154041,
+      "wins": 66383
+     },
+     "games": 5060,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "AD",
+     "style_holders": 16421,
+     "wins": 2671
+    },
+    {
+     "control": {
+      "games": 845590,
+      "wins": 382349
+     },
+     "games": 14679,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "AP",
+     "style_holders": 116105,
+     "wins": 6970
+    },
+    {
+     "control": {
+      "games": 845590,
+      "wins": 382349
+     },
+     "games": 22041,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "AP",
+     "style_holders": 116105,
+     "wins": 10248
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 136024
+  }
+ },
+ "147": {
+  "3081": {
+   "baseline": {
+    "games": 1148187,
+    "wins": 591291
+   },
+   "items": [
+    {
+     "control": {
+      "games": 944934,
+      "wins": 488710
+     },
+     "games": 3340,
+     "item": "2503",
+     "low_sample": false,
+     "name": "黯炎火炬",
+     "style": "不拆",
+     "style_holders": 34394,
+     "wins": 1767
+    },
+    {
+     "control": {
+      "games": 944934,
+      "wins": 488710
+     },
+     "games": 5817,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 34394,
+     "wins": 3034
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 34394
+  }
+ },
+ "15": {
+  "3081": {
+   "baseline": {
+    "games": 887052,
+    "wins": 425880
+   },
+   "items": [
+    {
+     "control": {
+      "games": 560055,
+      "wins": 264744
+     },
+     "games": 5075,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 72050,
+     "wins": 2899
+    },
+    {
+     "control": {
+      "games": 560055,
+      "wins": 264744
+     },
+     "games": 16739,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 72050,
+     "wins": 9048
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 72050
+  }
+ },
+ "150": {
+  "3081": {
+   "baseline": {
+    "games": 491531,
+    "wins": 228037
+   },
+   "items": [
+    {
+     "control": {
+      "games": 82709,
+      "wins": 40274
+     },
+     "games": 4238,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "坦克",
+     "style_holders": 9018,
+     "wins": 2124
+    },
+    {
+     "control": {
+      "games": 144739,
+      "wins": 65576
+     },
+     "games": 6748,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "AD",
+     "style_holders": 20689,
+     "wins": 3354
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 34078
+  }
+ },
+ "154": {
+  "3081": {
+   "baseline": {
+    "games": 279872,
+    "wins": 128861
+   },
+   "items": [
+    {
+     "control": {
+      "games": 175920,
+      "wins": 80057
+     },
+     "games": 7610,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 14889,
+     "wins": 3576
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 14889
+  }
+ },
+ "157": {
+  "3081": {
+   "baseline": {
+    "games": 1828828,
+    "wins": 1080234
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1160766,
+      "wins": 698496
+     },
+     "games": 22126,
+     "item": "3032",
+     "low_sample": false,
+     "name": "育恩塔尔荒野箭",
+     "style": "不拆",
+     "style_holders": 150974,
+     "wins": 13791
+    },
+    {
+     "control": {
+      "games": 1160766,
+      "wins": 698496
+     },
+     "games": 43039,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 150974,
+     "wins": 26575
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 150974
+  }
+ },
+ "16": {
+  "3081": {
+   "baseline": {
+    "games": 590273,
+    "wins": 301651
+   },
+   "items": [
+    {
+     "control": {
+      "games": 526308,
+      "wins": 271542
+     },
+     "games": 9296,
+     "item": "6621",
+     "low_sample": false,
+     "name": "黎明核心",
+     "style": "不拆",
+     "style_holders": 16950,
+     "wins": 5001
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 16950
+  }
+ },
+ "161": {
+  "3081": {
+   "baseline": {
+    "games": 790165,
+    "wins": 397904
+   },
+   "items": [
+    {
+     "control": {
+      "games": 571239,
+      "wins": 287734
+     },
+     "games": 12152,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 59941,
+     "wins": 6287
+    },
+    {
+     "control": {
+      "games": 571239,
+      "wins": 287734
+     },
+     "games": 10900,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 59941,
+     "wins": 5415
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 59941
+  }
+ },
+ "163": {
+  "3081": {
+   "baseline": {
+    "games": 484741,
+    "wins": 241370
+   },
+   "items": [
+    {
+     "control": {
+      "games": 350538,
+      "wins": 174321
+     },
+     "games": 4809,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 19149,
+     "wins": 2604
+    },
+    {
+     "control": {
+      "games": 350538,
+      "wins": 174321
+     },
+     "games": 3357,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 19149,
+     "wins": 1736
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 19149
+  }
+ },
+ "164": {
+  "3081": {
+   "baseline": {
+    "games": 433766,
+    "wins": 208063
+   },
+   "items": [
+    {
+     "control": {
+      "games": 229114,
+      "wins": 108821
+     },
+     "games": 16998,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 35202,
+     "wins": 8968
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 35202
+  }
+ },
+ "166": {
+  "3081": {
+   "baseline": {
+    "games": 613122,
+    "wins": 279401
+   },
+   "items": [
+    {
+     "control": {
+      "games": 351708,
+      "wins": 158872
+     },
+     "games": 14518,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 72235,
+     "wins": 7581
+    },
+    {
+     "control": {
+      "games": 351708,
+      "wins": 158872
+     },
+     "games": 5454,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 72235,
+     "wins": 2727
+    },
+    {
+     "control": {
+      "games": 351708,
+      "wins": 158872
+     },
+     "games": 3077,
+     "item": "6695",
+     "low_sample": false,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 72235,
+     "wins": 1510
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 72235
+  }
+ },
+ "17": {
+  "3081": {
+   "baseline": {
+    "games": 2169101,
+    "wins": 1164989
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1516440,
+      "wins": 799186
+     },
+     "games": 18470,
+     "item": "3118",
+     "low_sample": false,
+     "name": "残疫",
+     "style": "不拆",
+     "style_holders": 78416,
+     "wins": 9580
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 78416
+  }
+ },
+ "18": {
+  "3081": {
+   "baseline": {
+    "games": 1043696,
+    "wins": 493575
+   },
+   "items": [
+    {
+     "control": {
+      "games": 608260,
+      "wins": 279393
+     },
+     "games": 29007,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 107052,
+     "wins": 16249
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 107052
+  }
+ },
+ "19": {
+  "3081": {
+   "baseline": {
+    "games": 424649,
+    "wins": 205663
+   },
+   "items": [
+    {
+     "control": {
+      "games": 259656,
+      "wins": 123880
+     },
+     "games": 4416,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 30342,
+     "wins": 2297
+    },
+    {
+     "control": {
+      "games": 259656,
+      "wins": 123880
+     },
+     "games": 8364,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 30342,
+     "wins": 4241
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 30342
+  }
+ },
+ "2": {
+  "3081": {
+   "baseline": {
+    "games": 293767,
+    "wins": 139727
+   },
+   "items": [
+    {
+     "control": {
+      "games": 192101,
+      "wins": 90782
+     },
+     "games": 7829,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 17679,
+     "wins": 4172
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 17679
+  }
+ },
+ "20": {
+  "3081": {
+   "baseline": {
+    "games": 398828,
+    "wins": 181448
+   },
+   "items": [
+    {
+     "control": {
+      "games": 266184,
+      "wins": 118908
+     },
+     "games": 7513,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 24651,
+     "wins": 3505
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 24651
+  }
+ },
+ "200": {
+  "3081": {
+   "baseline": {
+    "games": 751462,
+    "wins": 418287
+   },
+   "items": [
+    {
+     "control": {
+      "games": 496386,
+      "wins": 274512
+     },
+     "games": 20779,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 80128,
+     "wins": 12941
+    },
+    {
+     "control": {
+      "games": 496386,
+      "wins": 274512
+     },
+     "games": 3639,
+     "item": "3032",
+     "low_sample": false,
+     "name": "育恩塔尔荒野箭",
+     "style": "不拆",
+     "style_holders": 80128,
+     "wins": 2198
+    },
+    {
+     "control": {
+      "games": 496386,
+      "wins": 274512
+     },
+     "games": 25314,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 80128,
+     "wins": 15263
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 80128
+  }
+ },
+ "201": {
+  "3081": {
+   "baseline": {
+    "games": 277474,
+    "wins": 133736
+   },
+   "items": [
+    {
+     "control": {
+      "games": 162137,
+      "wins": 75835
+     },
+     "games": 3944,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 8082,
+     "wins": 1839
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 8082
+  }
+ },
+ "202": {
+  "3081": {
+   "baseline": {
+    "games": 1861966,
+    "wins": 917815
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1018952,
+      "wins": 498259
+     },
+     "games": 16066,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 176082,
+     "wins": 9178
+    },
+    {
+     "control": {
+      "games": 1018952,
+      "wins": 498259
+     },
+     "games": 7704,
+     "item": "6695",
+     "low_sample": false,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 176082,
+     "wins": 4339
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 176082
+  }
+ },
+ "203": {
+  "3081": {
+   "baseline": {
+    "games": 479630,
+    "wins": 225066
+   },
+   "items": [
+    {
+     "control": {
+      "games": 297548,
+      "wins": 137924
+     },
+     "games": 16294,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 50659,
+     "wins": 8901
+    },
+    {
+     "control": {
+      "games": 297548,
+      "wins": 137924
+     },
+     "games": 3314,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 50659,
+     "wins": 1785
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 50659
+  }
+ },
+ "21": {
+  "3081": {
+   "baseline": {
+    "games": 2189782,
+    "wins": 1106227
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1337494,
+      "wins": 695299
+     },
+     "games": 10984,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "AP",
+     "style_holders": 95543,
+     "wins": 5936
+    },
+    {
+     "control": {
+      "games": 1337494,
+      "wins": 695299
+     },
+     "games": 16922,
+     "item": "4628",
+     "low_sample": false,
+     "name": "视界专注",
+     "style": "AP",
+     "style_holders": 95543,
+     "wins": 8832
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 131851
+  }
+ },
+ "22": {
+  "3081": {
+   "baseline": {
+    "games": 2296982,
+    "wins": 1009389
+   },
+   "items": [
+    {
+     "control": {
+      "games": 475484,
+      "wins": 211132
+     },
+     "games": 18483,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "AD",
+     "style_holders": 41379,
+     "wins": 10018
+    },
+    {
+     "control": {
+      "games": 1306686,
+      "wins": 576126
+     },
+     "games": 32624,
+     "item": "4005",
+     "low_sample": false,
+     "name": "帝国指令",
+     "style": "AP",
+     "style_holders": 141440,
+     "wins": 13708
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 184602
+  }
+ },
+ "221": {
+  "3081": {
+   "baseline": {
+    "games": 281567,
+    "wins": 132080
+   },
+   "items": [
+    {
+     "control": {
+      "games": 183593,
+      "wins": 85292
+     },
+     "games": 5970,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 25405,
+     "wins": 3326
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 25405
+  }
+ },
+ "222": {
+  "3081": {
+   "baseline": {
+    "games": 1355957,
+    "wins": 637436
+   },
+   "items": [
+    {
+     "control": {
+      "games": 819490,
+      "wins": 377085
+     },
+     "games": 35571,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 147417,
+     "wins": 19770
+    },
+    {
+     "control": {
+      "games": 819490,
+      "wins": 377085
+     },
+     "games": 19979,
+     "item": "3032",
+     "low_sample": false,
+     "name": "育恩塔尔荒野箭",
+     "style": "不拆",
+     "style_holders": 147417,
+     "wins": 10346
+    },
+    {
+     "control": {
+      "games": 819490,
+      "wins": 377085
+     },
+     "games": 7081,
+     "item": "3036",
+     "low_sample": false,
+     "name": "多米尼克领主的致意",
+     "style": "不拆",
+     "style_holders": 147417,
+     "wins": 3586
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 147417
+  }
+ },
+ "223": {
+  "3081": {
+   "baseline": {
+    "games": 2087912,
+    "wins": 1152934
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1356139,
+      "wins": 746049
+     },
+     "games": 79077,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 117465,
+     "wins": 46078
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 117465
+  }
+ },
+ "23": {
+  "3081": {
+   "baseline": {
+    "games": 1129060,
+    "wins": 575688
+   },
+   "items": [
+    {
+     "control": {
+      "games": 770590,
+      "wins": 388934
+     },
+     "games": 15639,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 67758,
+     "wins": 9497
+    },
+    {
+     "control": {
+      "games": 770590,
+      "wins": 388934
+     },
+     "games": 17230,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 67758,
+     "wins": 10283
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 67758
+  }
+ },
+ "233": {
+  "3081": {
+   "baseline": {
+    "games": 355243,
+    "wins": 173953
+   },
+   "items": [
+    {
+     "control": {
+      "games": 223831,
+      "wins": 108581
+     },
+     "games": 12928,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 24791,
+     "wins": 7424
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 24791
+  }
+ },
+ "234": {
+  "3081": {
+   "baseline": {
+    "games": 821788,
+    "wins": 433860
+   },
+   "items": [],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 0
+  }
+ },
+ "235": {
+  "3081": {
+   "baseline": {
+    "games": 1275725,
+    "wins": 605144
+   },
+   "items": [
+    {
+     "control": {
+      "games": 841252,
+      "wins": 400585
+     },
+     "games": 3466,
+     "item": "124011",
+     "low_sample": false,
+     "name": "花晓之剑",
+     "style": "不拆",
+     "style_holders": 111972,
+     "wins": 1913
+    },
+    {
+     "control": {
+      "games": 841252,
+      "wins": 400585
+     },
+     "games": 7739,
+     "item": "6621",
+     "low_sample": false,
+     "name": "黎明核心",
+     "style": "不拆",
+     "style_holders": 111972,
+     "wins": 4261
+    },
+    {
+     "control": {
+      "games": 841252,
+      "wins": 400585
+     },
+     "games": 28630,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 111972,
+     "wins": 14744
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 111972
+  }
+ },
+ "236": {
+  "3081": {
+   "baseline": {
+    "games": 2183950,
+    "wins": 1145315
+   },
+   "items": [
+    {
+     "control": {
+      "games": 476246,
+      "wins": 216424
+     },
+     "games": 11304,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 139272,
+     "wins": 6647
+    },
+    {
+     "control": {
+      "games": 476246,
+      "wins": 216424
+     },
+     "games": 4393,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 139272,
+     "wins": 2346
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 139272
+  }
+ },
+ "238": {
+  "3081": {
+   "baseline": {
+    "games": 1349315,
+    "wins": 663184
+   },
+   "items": [
+    {
+     "control": {
+      "games": 911647,
+      "wins": 443694
+     },
+     "games": 51183,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 139519,
+     "wins": 30500
+    },
+    {
+     "control": {
+      "games": 911647,
+      "wins": 443694
+     },
+     "games": 12009,
+     "item": "6695",
+     "low_sample": false,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 139519,
+     "wins": 6185
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 139519
+  }
+ },
+ "24": {
+  "3081": {
+   "baseline": {
+    "games": 854710,
+    "wins": 424971
+   },
+   "items": [
+    {
+     "control": {
+      "games": 544457,
+      "wins": 269093
+     },
+     "games": 17138,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 51770,
+     "wins": 9768
+    },
+    {
+     "control": {
+      "games": 544457,
+      "wins": 269093
+     },
+     "games": 4146,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 51770,
+     "wins": 2146
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 51770
+  }
+ },
+ "240": {
+  "3081": {
+   "baseline": {
+    "games": 176368,
+    "wins": 87319
+   },
+   "items": [
+    {
+     "control": {
+      "games": 99738,
+      "wins": 48832
+     },
+     "games": 3085,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 12804,
+     "wins": 1603
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 12804
+  }
+ },
+ "245": {
+  "3081": {
+   "baseline": {
+    "games": 1306126,
+    "wins": 701796
+   },
+   "items": [
+    {
+     "control": {
+      "games": 891471,
+      "wins": 479070
+     },
+     "games": 3393,
+     "item": "3135",
+     "low_sample": false,
+     "name": "虚空之杖",
+     "style": "不拆",
+     "style_holders": 102170,
+     "wins": 1897
+    },
+    {
+     "control": {
+      "games": 891471,
+      "wins": 479070
+     },
+     "games": 28293,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 102170,
+     "wins": 15739
+    },
+    {
+     "control": {
+      "games": 891471,
+      "wins": 479070
+     },
+     "games": 23775,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 102170,
+     "wins": 13165
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 102170
+  }
+ },
+ "246": {
+  "3081": {
+   "baseline": {
+    "games": 474890,
+    "wins": 225992
+   },
+   "items": [
+    {
+     "control": {
+      "games": 338814,
+      "wins": 161787
+     },
+     "games": 19291,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 51324,
+     "wins": 10782
+    },
+    {
+     "control": {
+      "games": 338814,
+      "wins": 161787
+     },
+     "games": 5922,
+     "item": "6695",
+     "low_sample": false,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 51324,
+     "wins": 2952
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 51324
+  }
+ },
+ "25": {
+  "3081": {
+   "baseline": {
+    "games": 1507207,
+    "wins": 816337
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1209398,
+      "wins": 660424
+     },
+     "games": 7325,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 50590,
+     "wins": 4110
+    },
+    {
+     "control": {
+      "games": 1209398,
+      "wins": 660424
+     },
+     "games": 4306,
+     "item": "3137",
+     "low_sample": false,
+     "name": "蜕生",
+     "style": "不拆",
+     "style_holders": 50590,
+     "wins": 2343
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 50590
+  }
+ },
+ "254": {
+  "3081": {
+   "baseline": {
+    "games": 501914,
+    "wins": 237874
+   },
+   "items": [
+    {
+     "control": {
+      "games": 311281,
+      "wins": 146436
+     },
+     "games": 11699,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 31101,
+     "wins": 6293
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 31101
+  }
+ },
+ "26": {
+  "3081": {
+   "baseline": {
+    "games": 718434,
+    "wins": 379726
+   },
+   "items": [
+    {
+     "control": {
+      "games": 565363,
+      "wins": 302291
+     },
+     "games": 6888,
+     "item": "4628",
+     "low_sample": false,
+     "name": "视界专注",
+     "style": "不拆",
+     "style_holders": 50954,
+     "wins": 3623
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 50954
+  }
+ },
+ "266": {
+  "3081": {
+   "baseline": {
+    "games": 1024243,
+    "wins": 486644
+   },
+   "items": [
+    {
+     "control": {
+      "games": 581775,
+      "wins": 275095
+     },
+     "games": 55116,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 109337,
+     "wins": 28440
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 109337
+  }
+ },
+ "267": {
+  "3081": {
+   "baseline": {
+    "games": 334228,
+    "wins": 167193
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1407221,
+      "wins": 708648
+     },
+     "games": 4645,
+     "item": "6617",
+     "low_sample": false,
+     "name": "月石再生器",
+     "style": "不拆",
+     "style_holders": 45363,
+     "wins": 2387
+    },
+    {
+     "control": {
+      "games": 1407221,
+      "wins": 708648
+     },
+     "games": 4068,
+     "item": "4005",
+     "low_sample": false,
+     "name": "帝国指令",
+     "style": "不拆",
+     "style_holders": 45363,
+     "wins": 2059
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 45363
+  }
+ },
+ "268": {
+  "3081": {
+   "baseline": {
+    "games": 406919,
+    "wins": 195334
+   },
+   "items": [
+    {
+     "control": {
+      "games": 327295,
+      "wins": 155607
+     },
+     "games": 3850,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 26230,
+     "wins": 2066
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 26230
+  }
+ },
+ "27": {
+  "3081": {
+   "baseline": {
+    "games": 890608,
+    "wins": 446027
+   },
+   "items": [
+    {
+     "control": {
+      "games": 693181,
+      "wins": 348942
+     },
+     "games": 3146,
+     "item": "6653",
+     "low_sample": false,
+     "name": "兰德里的折磨",
+     "style": "不拆",
+     "style_holders": 28728,
+     "wins": 1736
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 28728
+  }
+ },
+ "28": {
+  "3081": {
+   "baseline": {
+    "games": 144204,
+    "wins": 68550
+   },
+   "items": [
+    {
+     "control": {
+      "games": 83140,
+      "wins": 38472
+     },
+     "games": 2854,
+     "item": "4645",
+     "low_sample": true,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 14334,
+     "wins": 1427
+    },
+    {
+     "control": {
+      "games": 83140,
+      "wins": 38472
+     },
+     "games": 4453,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 14334,
+     "wins": 2219
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 14334
+  }
+ },
+ "29": {
+  "3081": {
+   "baseline": {
+    "games": 1340659,
+    "wins": 636665
+   },
+   "items": [
+    {
+     "control": {
+      "games": 695941,
+      "wins": 323490
+     },
+     "games": 45602,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "AD",
+     "style_holders": 133774,
+     "wins": 26529
+    },
+    {
+     "control": {
+      "games": 695941,
+      "wins": 323490
+     },
+     "games": 4726,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "AD",
+     "style_holders": 133774,
+     "wins": 2636
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 146321
+  }
+ },
+ "3": {
+  "3081": {
+   "baseline": {
+    "games": 884825,
+    "wins": 467607
+   },
+   "items": [
+    {
+     "control": {
+      "games": 534201,
+      "wins": 277773
+     },
+     "games": 10487,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 26980,
+     "wins": 5506
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 26980
+  }
+ },
+ "30": {
+  "3081": {
+   "baseline": {
+    "games": 2019543,
+    "wins": 921264
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1430319,
+      "wins": 648524
+     },
+     "games": 32552,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 206327,
+     "wins": 16170
+    },
+    {
+     "control": {
+      "games": 1430319,
+      "wins": 648524
+     },
+     "games": 12248,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 206327,
+     "wins": 5968
+    },
+    {
+     "control": {
+      "games": 1430319,
+      "wins": 648524
+     },
+     "games": 7123,
+     "item": "3135",
+     "low_sample": false,
+     "name": "虚空之杖",
+     "style": "不拆",
+     "style_holders": 206327,
+     "wins": 3329
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 206327
+  }
+ },
+ "31": {
+  "3081": {
+   "baseline": {
+    "games": 1257957,
+    "wins": 597534
+   },
+   "items": [
+    {
+     "control": {
+      "games": 809459,
+      "wins": 375905
+     },
+     "games": 45366,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 85628,
+     "wins": 22016
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 85628
+  }
+ },
+ "32": {
+  "3081": {
+   "baseline": {
+    "games": 597895,
+    "wins": 288433
+   },
+   "items": [
+    {
+     "control": {
+      "games": 370384,
+      "wins": 175497
+     },
+     "games": 5931,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 16077,
+     "wins": 2909
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 16077
+  }
+ },
+ "33": {
+  "3081": {
+   "baseline": {
+    "games": 313818,
+    "wins": 143261
+   },
+   "items": [
+    {
+     "control": {
+      "games": 167981,
+      "wins": 73087
+     },
+     "games": 1256,
+     "item": "6665",
+     "low_sample": true,
+     "name": "千变者贾修",
+     "style": "不拆",
+     "style_holders": 8749,
+     "wins": 581
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 8749
+  }
+ },
+ "34": {
+  "3081": {
+   "baseline": {
+    "games": 427903,
+    "wins": 190457
+   },
+   "items": [
+    {
+     "control": {
+      "games": 334933,
+      "wins": 149134
+     },
+     "games": 3490,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 29152,
+     "wins": 1685
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 29152
+  }
+ },
+ "35": {
+  "3081": {
+   "baseline": {
+    "games": 1581595,
+    "wins": 756502
+   },
+   "items": [
+    {
+     "control": {
+      "games": 510464,
+      "wins": 279332
+     },
+     "games": 2543,
+     "item": "4005",
+     "low_sample": true,
+     "name": "帝国指令",
+     "style": "AP",
+     "style_holders": 40970,
+     "wins": 1539
+    },
+    {
+     "control": {
+      "games": 510464,
+      "wins": 279332
+     },
+     "games": 3904,
+     "item": "4628",
+     "low_sample": false,
+     "name": "视界专注",
+     "style": "AP",
+     "style_holders": 40970,
+     "wins": 2202
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 120754
+  }
+ },
+ "350": {
+  "3081": {
+   "baseline": {
+    "games": 521331,
+    "wins": 278936
+   },
+   "items": [
+    {
+     "control": {
+      "games": 482078,
+      "wins": 259283
+     },
+     "games": 12931,
+     "item": "6621",
+     "low_sample": false,
+     "name": "黎明核心",
+     "style": "不拆",
+     "style_holders": 20146,
+     "wins": 7251
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 20146
+  }
+ },
+ "36": {
+  "3081": {
+   "baseline": {
+    "games": 1445649,
+    "wins": 745327
+   },
+   "items": [
+    {
+     "control": {
+      "games": 803785,
+      "wins": 406456
+     },
+     "games": 67313,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 111051,
+     "wins": 35280
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 111051
+  }
+ },
+ "360": {
+  "3081": {
+   "baseline": {
+    "games": 695503,
+    "wins": 332404
+   },
+   "items": [
+    {
+     "control": {
+      "games": 344119,
+      "wins": 151041
+     },
+     "games": 22865,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 79179,
+     "wins": 12614
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 79179
+  }
+ },
+ "37": {
+  "3081": {
+   "baseline": {
+    "games": 772727,
+    "wins": 421665
+   },
+   "items": [
+    {
+     "control": {
+      "games": 673491,
+      "wins": 369844
+     },
+     "games": 16280,
+     "item": "6621",
+     "low_sample": false,
+     "name": "黎明核心",
+     "style": "不拆",
+     "style_holders": 29147,
+     "wins": 9338
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 29147
+  }
+ },
+ "38": {
+  "3081": {
+   "baseline": {
+    "games": 511331,
+    "wins": 257136
+   },
+   "items": [
+    {
+     "control": {
+      "games": 372067,
+      "wins": 187989
+     },
+     "games": 18631,
+     "item": "6657",
+     "low_sample": false,
+     "name": "时光之杖",
+     "style": "不拆",
+     "style_holders": 47387,
+     "wins": 10085
+    },
+    {
+     "control": {
+      "games": 372067,
+      "wins": 187989
+     },
+     "games": 2668,
+     "item": "3118",
+     "low_sample": true,
+     "name": "残疫",
+     "style": "不拆",
+     "style_holders": 47387,
+     "wins": 1395
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 47387
+  }
+ },
+ "39": {
+  "3081": {
+   "baseline": {
+    "games": 560627,
+    "wins": 281469
+   },
+   "items": [
+    {
+     "control": {
+      "games": 335763,
+      "wins": 166337
+     },
+     "games": 18777,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 47945,
+     "wins": 11347
+    },
+    {
+     "control": {
+      "games": 335763,
+      "wins": 166337
+     },
+     "games": 11936,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 47945,
+     "wins": 6568
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 47945
+  }
+ },
+ "4": {
+  "3081": {
+   "baseline": {
+    "games": 1844599,
+    "wins": 1044588
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1331595,
+      "wins": 756454
+     },
+     "games": 34599,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 127997,
+     "wins": 20579
+    },
+    {
+     "control": {
+      "games": 1331595,
+      "wins": 756454
+     },
+     "games": 20848,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 127997,
+     "wins": 11987
+    },
+    {
+     "control": {
+      "games": 1331595,
+      "wins": 756454
+     },
+     "games": 4456,
+     "item": "3135",
+     "low_sample": false,
+     "name": "虚空之杖",
+     "style": "不拆",
+     "style_holders": 127997,
+     "wins": 2498
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 127997
+  }
+ },
+ "40": {
+  "3081": {
+   "baseline": {
+    "games": 351624,
+    "wins": 189842
+   },
+   "items": [
+    {
+     "control": {
+      "games": 314077,
+      "wins": 170702
+     },
+     "games": 5104,
+     "item": "6621",
+     "low_sample": false,
+     "name": "黎明核心",
+     "style": "不拆",
+     "style_holders": 11347,
+     "wins": 2973
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 11347
+  }
+ },
+ "41": {
+  "3081": {
+   "baseline": {
+    "games": 1613906,
+    "wins": 771380
+   },
+   "items": [
+    {
+     "control": {
+      "games": 982854,
+      "wins": 471030
+     },
+     "games": 28226,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 139013,
+     "wins": 15516
+    },
+    {
+     "control": {
+      "games": 982854,
+      "wins": 471030
+     },
+     "games": 6435,
+     "item": "3036",
+     "low_sample": false,
+     "name": "多米尼克领主的致意",
+     "style": "不拆",
+     "style_holders": 139013,
+     "wins": 3315
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 139013
+  }
+ },
+ "412": {
+  "3081": {
+   "baseline": {
+    "games": 1116564,
+    "wins": 576689
+   },
+   "items": [
+    {
+     "control": {
+      "games": 624030,
+      "wins": 312563
+     },
+     "games": 4494,
+     "item": "6665",
+     "low_sample": false,
+     "name": "千变者贾修",
+     "style": "不拆",
+     "style_holders": 34076,
+     "wins": 2322
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 34076
+  }
+ },
+ "42": {
+  "3081": {
+   "baseline": {
+    "games": 1352486,
+    "wins": 711640
+   },
+   "items": [
+    {
+     "control": {
+      "games": 722134,
+      "wins": 361307
+     },
+     "games": 26672,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 101631,
+     "wins": 17484
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 101631
+  }
+ },
+ "420": {
+  "3081": {
+   "baseline": {
+    "games": 495989,
+    "wins": 236111
+   },
+   "items": [
+    {
+     "control": {
+      "games": 261551,
+      "wins": 121860
+     },
+     "games": 7587,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 29653,
+     "wins": 4101
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 29653
+  }
+ },
+ "421": {
+  "3081": {
+   "baseline": {
+    "games": 149668,
+    "wins": 73305
+   },
+   "items": [
+    {
+     "control": {
+      "games": 91043,
+      "wins": 44040
+     },
+     "games": 3037,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 10902,
+     "wins": 1554
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 10902
+  }
+ },
+ "427": {
+  "3081": {
+   "baseline": {
+    "games": 176007,
+    "wins": 91832
+   },
+   "items": [
+    {
+     "control": {
+      "games": 157052,
+      "wins": 82550
+     },
+     "games": 2892,
+     "item": "6621",
+     "low_sample": true,
+     "name": "黎明核心",
+     "style": "不拆",
+     "style_holders": 6253,
+     "wins": 1682
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 6253
+  }
+ },
+ "429": {
+  "3081": {
+   "baseline": {
+    "games": 349380,
+    "wins": 171677
+   },
+   "items": [
+    {
+     "control": {
+      "games": 268440,
+      "wins": 130926
+     },
+     "games": 20571,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 35348,
+     "wins": 12065
+    },
+    {
+     "control": {
+      "games": 268440,
+      "wins": 130926
+     },
+     "games": 2773,
+     "item": "3087",
+     "low_sample": true,
+     "name": "斯塔缇克电刃",
+     "style": "不拆",
+     "style_holders": 35348,
+     "wins": 1445
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 35348
+  }
+ },
+ "43": {
+  "3081": {
+   "baseline": {
+    "games": 551128,
+    "wins": 270862
+   },
+   "items": [
+    {
+     "control": {
+      "games": 450129,
+      "wins": 223348
+     },
+     "games": 3130,
+     "item": "6621",
+     "low_sample": false,
+     "name": "黎明核心",
+     "style": "不拆",
+     "style_holders": 15800,
+     "wins": 1684
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 15800
+  }
+ },
+ "432": {
+  "3081": {
+   "baseline": {
+    "games": 178888,
+    "wins": 85376
+   },
+   "items": [
+    {
+     "control": {
+      "games": 403469,
+      "wins": 197796
+     },
+     "games": 3192,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "AP",
+     "style_holders": 18555,
+     "wins": 1769
+    },
+    {
+     "control": {
+      "games": 403469,
+      "wins": 197796
+     },
+     "games": 2406,
+     "item": "4645",
+     "low_sample": true,
+     "name": "影焰",
+     "style": "AP",
+     "style_holders": 18555,
+     "wins": 1259
+    },
+    {
+     "control": {
+      "games": 149466,
+      "wins": 63660
+     },
+     "games": 3090,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "AD",
+     "style_holders": 8096,
+     "wins": 1425
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 32637
+  }
+ },
+ "44": {
+  "3081": {
+   "baseline": {
+    "games": 211208,
+    "wins": 109893
+   },
+   "items": [
+    {
+     "control": {
+      "games": 138059,
+      "wins": 70327
+     },
+     "games": 2072,
+     "item": "3084",
+     "low_sample": true,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 4301,
+     "wins": 1045
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 4301
+  }
+ },
+ "45": {
+  "3081": {
+   "baseline": {
+    "games": 1120819,
+    "wins": 557318
+   },
+   "items": [
+    {
+     "control": {
+      "games": 835214,
+      "wins": 415370
+     },
+     "games": 18540,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 98738,
+     "wins": 9506
+    },
+    {
+     "control": {
+      "games": 835214,
+      "wins": 415370
+     },
+     "games": 6452,
+     "item": "3135",
+     "low_sample": false,
+     "name": "虚空之杖",
+     "style": "不拆",
+     "style_holders": 98738,
+     "wins": 3228
+    },
+    {
+     "control": {
+      "games": 835214,
+      "wins": 415370
+     },
+     "games": 5449,
+     "item": "3137",
+     "low_sample": false,
+     "name": "蜕生",
+     "style": "不拆",
+     "style_holders": 98738,
+     "wins": 2688
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 98738
+  }
+ },
+ "48": {
+  "3081": {
+   "baseline": {
+    "games": 1677868,
+    "wins": 853153
+   },
+   "items": [
+    {
+     "control": {
+      "games": 401463,
+      "wins": 211163
+     },
+     "games": 8875,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "AD",
+     "style_holders": 24649,
+     "wins": 5080
+    },
+    {
+     "control": {
+      "games": 401463,
+      "wins": 211163
+     },
+     "games": 4783,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "AD",
+     "style_holders": 24649,
+     "wins": 2717
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 50680
+  }
+ },
+ "497": {
+  "3081": {
+   "baseline": {
+    "games": 156393,
+    "wins": 75223
+   },
+   "items": [
+    {
+     "control": {
+      "games": 602031,
+      "wins": 287106
+     },
+     "games": 2570,
+     "item": "6665",
+     "low_sample": true,
+     "name": "千变者贾修",
+     "style": "不拆",
+     "style_holders": 19297,
+     "wins": 1244
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 19297
+  }
+ },
+ "498": {
+  "3081": {
+   "baseline": {
+    "games": 628516,
+    "wins": 300185
+   },
+   "items": [
+    {
+     "control": {
+      "games": 391200,
+      "wins": 183565
+     },
+     "games": 4018,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 57044,
+     "wins": 2384
+    },
+    {
+     "control": {
+      "games": 391200,
+      "wins": 183565
+     },
+     "games": 14457,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 57044,
+     "wins": 7941
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 57044
+  }
+ },
+ "5": {
+  "3081": {
+   "baseline": {
+    "games": 1611302,
+    "wins": 886654
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1076749,
+      "wins": 596798
+     },
+     "games": 18959,
+     "item": "3087",
+     "low_sample": false,
+     "name": "斯塔缇克电刃",
+     "style": "不拆",
+     "style_holders": 96486,
+     "wins": 11182
+    },
+    {
+     "control": {
+      "games": 1076749,
+      "wins": 596798
+     },
+     "games": 8370,
+     "item": "2510",
+     "low_sample": false,
+     "name": "黄昏与黎明",
+     "style": "不拆",
+     "style_holders": 96486,
+     "wins": 4793
+    },
+    {
+     "control": {
+      "games": 1076749,
+      "wins": 596798
+     },
+     "games": 29655,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 96486,
+     "wins": 16802
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 96486
+  }
+ },
+ "50": {
+  "3081": {
+   "baseline": {
+    "games": 1400342,
+    "wins": 692220
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1053167,
+      "wins": 516311
+     },
+     "games": 4729,
+     "item": "6665",
+     "low_sample": false,
+     "name": "千变者贾修",
+     "style": "不拆",
+     "style_holders": 53495,
+     "wins": 2491
+    },
+    {
+     "control": {
+      "games": 1053167,
+      "wins": 516311
+     },
+     "games": 3210,
+     "item": "4633",
+     "low_sample": false,
+     "name": "裂隙制造者",
+     "style": "不拆",
+     "style_holders": 53495,
+     "wins": 1687
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 53495
+  }
+ },
+ "51": {
+  "3081": {
+   "baseline": {
+    "games": 2153875,
+    "wins": 1071172
+   },
+   "items": [
+    {
+     "control": {
+      "games": 761836,
+      "wins": 357824
+     },
+     "games": 20210,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 172686,
+     "wins": 11206
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 172686
+  }
+ },
+ "516": {
+  "3081": {
+   "baseline": {
+    "games": 684875,
+    "wins": 325929
+   },
+   "items": [
+    {
+     "control": {
+      "games": 369061,
+      "wins": 170251
+     },
+     "games": 5222,
+     "item": "6665",
+     "low_sample": false,
+     "name": "千变者贾修",
+     "style": "不拆",
+     "style_holders": 45130,
+     "wins": 2500
+    },
+    {
+     "control": {
+      "games": 369061,
+      "wins": 170251
+     },
+     "games": 22995,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 45130,
+     "wins": 10750
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 45130
+  }
+ },
+ "517": {
+  "3081": {
+   "baseline": {
+    "games": 1290872,
+    "wins": 636898
+   },
+   "items": [
+    {
+     "control": {
+      "games": 941428,
+      "wins": 461637
+     },
+     "games": 4946,
+     "item": "3146",
+     "low_sample": false,
+     "name": "海克斯科技枪刃",
+     "style": "不拆",
+     "style_holders": 81920,
+     "wins": 2637
+    },
+    {
+     "control": {
+      "games": 941428,
+      "wins": 461637
+     },
+     "games": 14149,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 81920,
+     "wins": 7329
+    },
+    {
+     "control": {
+      "games": 941428,
+      "wins": 461637
+     },
+     "games": 11043,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 81920,
+     "wins": 5532
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 81920
+  }
+ },
+ "518": {
+  "3081": {
+   "baseline": {
+    "games": 342892,
+    "wins": 158896
+   },
+   "items": [
+    {
+     "control": {
+      "games": 237352,
+      "wins": 109058
+     },
+     "games": 4588,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 20844,
+     "wins": 2250
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 20844
+  }
+ },
+ "523": {
+  "3081": {
+   "baseline": {
+    "games": 571094,
+    "wins": 280852
+   },
+   "items": [
+    {
+     "control": {
+      "games": 296214,
+      "wins": 139567
+     },
+     "games": 3181,
+     "item": "3036",
+     "low_sample": false,
+     "name": "多米尼克领主的致意",
+     "style": "不拆",
+     "style_holders": 62884,
+     "wins": 1739
+    },
+    {
+     "control": {
+      "games": 296214,
+      "wins": 139567
+     },
+     "games": 11591,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 62884,
+     "wins": 6220
+    },
+    {
+     "control": {
+      "games": 296214,
+      "wins": 139567
+     },
+     "games": 4897,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 62884,
+     "wins": 2603
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 62884
+  }
+ },
+ "526": {
+  "3081": {
+   "baseline": {
+    "games": 526427,
+    "wins": 285421
+   },
+   "items": [
+    {
+     "control": {
+      "games": 292887,
+      "wins": 153031
+     },
+     "games": 8604,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 16995,
+     "wins": 4390
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 16995
+  }
+ },
+ "53": {
+  "3081": {
+   "baseline": {
+    "games": 1130410,
+    "wins": 527524
+   },
+   "items": [
+    {
+     "control": {
+      "games": 768860,
+      "wins": 357958
+     },
+     "games": 686,
+     "item": "3119",
+     "low_sample": true,
+     "name": "凛冬之临",
+     "style": "不拆",
+     "style_holders": 31505,
+     "wins": 336
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 31505
+  }
+ },
+ "54": {
+  "3081": {
+   "baseline": {
+    "games": 1577351,
+    "wins": 759223
+   },
+   "items": [
+    {
+     "control": {
+      "games": 941607,
+      "wins": 433558
+     },
+     "games": 11126,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 86870,
+     "wins": 5344
+    },
+    {
+     "control": {
+      "games": 941607,
+      "wins": 433558
+     },
+     "games": 13158,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 86870,
+     "wins": 6311
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 86870
+  }
+ },
+ "55": {
+  "3081": {
+   "baseline": {
+    "games": 1343861,
+    "wins": 667118
+   },
+   "items": [
+    {
+     "control": {
+      "games": 958767,
+      "wins": 483019
+     },
+     "games": 26019,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "AD",
+     "style_holders": 143648,
+     "wins": 14602
+    },
+    {
+     "control": {
+      "games": 958767,
+      "wins": 483019
+     },
+     "games": 13309,
+     "item": "3302",
+     "low_sample": false,
+     "name": "界弓",
+     "style": "AD",
+     "style_holders": 143648,
+     "wins": 7181
+    },
+    {
+     "control": {
+      "games": 958767,
+      "wins": 483019
+     },
+     "games": 41584,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "AD",
+     "style_holders": 143648,
+     "wins": 22392
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 157571
+  }
+ },
+ "555": {
+  "3081": {
+   "baseline": {
+    "games": 898797,
+    "wins": 425184
+   },
+   "items": [
+    {
+     "control": {
+      "games": 623148,
+      "wins": 294825
+     },
+     "games": 27510,
+     "item": "6695",
+     "low_sample": false,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 133151,
+     "wins": 14237
+    },
+    {
+     "control": {
+      "games": 623148,
+      "wins": 294825
+     },
+     "games": 4359,
+     "item": "3142",
+     "low_sample": false,
+     "name": "幽梦之灵",
+     "style": "不拆",
+     "style_holders": 133151,
+     "wins": 2211
+    },
+    {
+     "control": {
+      "games": 623148,
+      "wins": 294825
+     },
+     "games": 10349,
+     "item": "6696",
+     "low_sample": false,
+     "name": "公理圆弧",
+     "style": "不拆",
+     "style_holders": 133151,
+     "wins": 5227
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 133151
+  }
+ },
+ "56": {
+  "3081": {
+   "baseline": {
+    "games": 672051,
+    "wins": 336670
+   },
+   "items": [
+    {
+     "control": {
+      "games": 442471,
+      "wins": 217634
+     },
+     "games": 17205,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 49604,
+     "wins": 10271
+    },
+    {
+     "control": {
+      "games": 442471,
+      "wins": 217634
+     },
+     "games": 2619,
+     "item": "6695",
+     "low_sample": true,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 49604,
+     "wins": 1403
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 49604
+  }
+ },
+ "57": {
+  "3081": {
+   "baseline": {
+    "games": 1326447,
+    "wins": 656209
+   },
+   "items": [
+    {
+     "control": {
+      "games": 929661,
+      "wins": 456089
+     },
+     "games": 1693,
+     "item": "6665",
+     "low_sample": true,
+     "name": "千变者贾修",
+     "style": "不拆",
+     "style_holders": 36261,
+     "wins": 845
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 36261
+  }
+ },
+ "58": {
+  "3081": {
+   "baseline": {
+    "games": 651302,
+    "wins": 297200
+   },
+   "items": [
+    {
+     "control": {
+      "games": 427945,
+      "wins": 193277
+     },
+     "games": 20276,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 38891,
+     "wins": 10951
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 38891
+  }
+ },
+ "59": {
+  "3081": {
+   "baseline": {
+    "games": 1330031,
+    "wins": 607211
+   },
+   "items": [
+    {
+     "control": {
+      "games": 792054,
+      "wins": 351036
+     },
+     "games": 27423,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 83898,
+     "wins": 14016
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 83898
+  }
+ },
+ "6": {
+  "3081": {
+   "baseline": {
+    "games": 515714,
+    "wins": 235186
+   },
+   "items": [
+    {
+     "control": {
+      "games": 276090,
+      "wins": 121733
+     },
+     "games": 9072,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 39746,
+     "wins": 4429
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 39746
+  }
+ },
+ "60": {
+  "3081": {
+   "baseline": {
+    "games": 176509,
+    "wins": 84598
+   },
+   "items": [
+    {
+     "control": {
+      "games": 116188,
+      "wins": 55172
+     },
+     "games": 3712,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 13302,
+     "wins": 1880
+    },
+    {
+     "control": {
+      "games": 116188,
+      "wins": 55172
+     },
+     "games": 2612,
+     "item": "4645",
+     "low_sample": true,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 13302,
+     "wins": 1269
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 13302
+  }
+ },
+ "61": {
+  "3081": {
+   "baseline": {
+    "games": 540848,
+    "wins": 264477
+   },
+   "items": [
+    {
+     "control": {
+      "games": 357537,
+      "wins": 173227
+     },
+     "games": 10057,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 36466,
+     "wins": 5346
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 36466
+  }
+ },
+ "62": {
+  "3081": {
+   "baseline": {
+    "games": 880484,
+    "wins": 434383
+   },
+   "items": [
+    {
+     "control": {
+      "games": 564246,
+      "wins": 272879
+     },
+     "games": 27265,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 60855,
+     "wins": 15682
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 60855
+  }
+ },
+ "63": {
+  "3081": {
+   "baseline": {
+    "games": 1734040,
+    "wins": 866145
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1170102,
+      "wins": 587474
+     },
+     "games": 7052,
+     "item": "6653",
+     "low_sample": false,
+     "name": "兰德里的折磨",
+     "style": "不拆",
+     "style_holders": 121556,
+     "wins": 3716
+    },
+    {
+     "control": {
+      "games": 1170102,
+      "wins": 587474
+     },
+     "games": 16142,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 121556,
+     "wins": 8434
+    },
+    {
+     "control": {
+      "games": 1170102,
+      "wins": 587474
+     },
+     "games": 5351,
+     "item": "3135",
+     "low_sample": false,
+     "name": "虚空之杖",
+     "style": "不拆",
+     "style_holders": 121556,
+     "wins": 2784
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 121556
+  }
+ },
+ "64": {
+  "3081": {
+   "baseline": {
+    "games": 1167997,
+    "wins": 535517
+   },
+   "items": [
+    {
+     "control": {
+      "games": 684591,
+      "wins": 312333
+     },
+     "games": 47973,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 114529,
+     "wins": 25505
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 114529
+  }
+ },
+ "67": {
+  "3081": {
+   "baseline": {
+    "games": 1558998,
+    "wins": 800260
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1074445,
+      "wins": 547986
+     },
+     "games": 8773,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 192374,
+     "wins": 5162
+    },
+    {
+     "control": {
+      "games": 1074445,
+      "wins": 547986
+     },
+     "games": 111278,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 192374,
+     "wins": 64263
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 192374
+  }
+ },
+ "68": {
+  "3081": {
+   "baseline": {
+    "games": 985282,
+    "wins": 491307
+   },
+   "items": [
+    {
+     "control": {
+      "games": 669227,
+      "wins": 330898
+     },
+     "games": 12441,
+     "item": "6653",
+     "low_sample": false,
+     "name": "兰德里的折磨",
+     "style": "不拆",
+     "style_holders": 70274,
+     "wins": 6575
+    },
+    {
+     "control": {
+      "games": 669227,
+      "wins": 330898
+     },
+     "games": 12606,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 70274,
+     "wins": 6616
+    },
+    {
+     "control": {
+      "games": 669227,
+      "wins": 330898
+     },
+     "games": 16429,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 70274,
+     "wins": 8604
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 70274
+  }
+ },
+ "69": {
+  "3081": {
+   "baseline": {
+    "games": 301094,
+    "wins": 137495
+   },
+   "items": [
+    {
+     "control": {
+      "games": 243192,
+      "wins": 111400
+     },
+     "games": 3003,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 21240,
+     "wins": 1485
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 21240
+  }
+ },
+ "7": {
+  "3081": {
+   "baseline": {
+    "games": 484954,
+    "wins": 212699
+   },
+   "items": [
+    {
+     "control": {
+      "games": 295235,
+      "wins": 126911
+     },
+     "games": 11801,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 46708,
+     "wins": 5464
+    },
+    {
+     "control": {
+      "games": 295235,
+      "wins": 126911
+     },
+     "games": 8863,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 46708,
+     "wins": 4067
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 46708
+  }
+ },
+ "711": {
+  "3081": {
+   "baseline": {
+    "games": 367293,
+    "wins": 180261
+   },
+   "items": [
+    {
+     "control": {
+      "games": 249374,
+      "wins": 121274
+     },
+     "games": 6101,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 27116,
+     "wins": 3217
+    },
+    {
+     "control": {
+      "games": 249374,
+      "wins": 121274
+     },
+     "games": 4864,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 27116,
+     "wins": 2456
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 27116
+  }
+ },
+ "72": {
+  "3081": {
+   "baseline": {
+    "games": 349403,
+    "wins": 165761
+   },
+   "items": [
+    {
+     "control": {
+      "games": 217765,
+      "wins": 101734
+     },
+     "games": 3994,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 10609,
+     "wins": 1930
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 10609
+  }
+ },
+ "74": {
+  "3081": {
+   "baseline": {
+    "games": 512718,
+    "wins": 258513
+   },
+   "items": [
+    {
+     "control": {
+      "games": 383177,
+      "wins": 192166
+     },
+     "games": 6805,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 36175,
+     "wins": 3677
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 36175
+  }
+ },
+ "75": {
+  "3081": {
+   "baseline": {
+    "games": 813802,
+    "wins": 406346
+   },
+   "items": [
+    {
+     "control": {
+      "games": 157561,
+      "wins": 80319
+     },
+     "games": 12507,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "AD",
+     "style_holders": 23251,
+     "wins": 6459
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 49887
+  }
+ },
+ "76": {
+  "3081": {
+   "baseline": {
+    "games": 1166612,
+    "wins": 550951
+   },
+   "items": [
+    {
+     "control": {
+      "games": 805791,
+      "wins": 380735
+     },
+     "games": 18676,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 81489,
+     "wins": 9129
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 81489
+  }
+ },
+ "77": {
+  "3081": {
+   "baseline": {
+    "games": 724684,
+    "wins": 348583
+   },
+   "items": [
+    {
+     "control": {
+      "games": 378213,
+      "wins": 183499
+     },
+     "games": 8230,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "AP",
+     "style_holders": 34655,
+     "wins": 4270
+    },
+    {
+     "control": {
+      "games": 378213,
+      "wins": 183499
+     },
+     "games": 9894,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "AP",
+     "style_holders": 34655,
+     "wins": 5049
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 42713
+  }
+ },
+ "777": {
+  "3081": {
+   "baseline": {
+    "games": 1491081,
+    "wins": 800794
+   },
+   "items": [
+    {
+     "control": {
+      "games": 889471,
+      "wins": 483972
+     },
+     "games": 26327,
+     "item": "3032",
+     "low_sample": false,
+     "name": "育恩塔尔荒野箭",
+     "style": "不拆",
+     "style_holders": 126904,
+     "wins": 15235
+    },
+    {
+     "control": {
+      "games": 889471,
+      "wins": 483972
+     },
+     "games": 34585,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 126904,
+     "wins": 19729
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 126904
+  }
+ },
+ "78": {
+  "3081": {
+   "baseline": {
+    "games": 593657,
+    "wins": 320646
+   },
+   "items": [
+    {
+     "control": {
+      "games": 316716,
+      "wins": 159801
+     },
+     "games": 4157,
+     "item": "6665",
+     "low_sample": false,
+     "name": "千变者贾修",
+     "style": "不拆",
+     "style_holders": 31410,
+     "wins": 2278
+    },
+    {
+     "control": {
+      "games": 316716,
+      "wins": 159801
+     },
+     "games": 13885,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 31410,
+     "wins": 7230
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 31410
+  }
+ },
+ "79": {
+  "3081": {
+   "baseline": {
+    "games": 777212,
+    "wins": 379886
+   },
+   "items": [
+    {
+     "control": {
+      "games": 511077,
+      "wins": 247102
+     },
+     "games": 11500,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 46796,
+     "wins": 6081
+    },
+    {
+     "control": {
+      "games": 511077,
+      "wins": 247102
+     },
+     "games": 7800,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 46796,
+     "wins": 3933
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 46796
+  }
+ },
+ "799": {
+  "3081": {
+   "baseline": {
+    "games": 798574,
+    "wins": 428996
+   },
+   "items": [
+    {
+     "control": {
+      "games": 501901,
+      "wins": 268047
+     },
+     "games": 53442,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 93273,
+     "wins": 32359
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 93273
+  }
+ },
+ "8": {
+  "3081": {
+   "baseline": {
+    "games": 1155596,
+    "wins": 555421
+   },
+   "items": [
+    {
+     "control": {
+      "games": 815777,
+      "wins": 385943
+     },
+     "games": 12883,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 81660,
+     "wins": 6970
+    },
+    {
+     "control": {
+      "games": 815777,
+      "wins": 385943
+     },
+     "games": 4393,
+     "item": "4629",
+     "low_sample": false,
+     "name": "星界驱驰",
+     "style": "不拆",
+     "style_holders": 81660,
+     "wins": 2280
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 81660
+  }
+ },
+ "80": {
+  "3081": {
+   "baseline": {
+    "games": 1025592,
+    "wins": 520285
+   },
+   "items": [
+    {
+     "control": {
+      "games": 626178,
+      "wins": 314093
+     },
+     "games": 30118,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 80529,
+     "wins": 17816
+    },
+    {
+     "control": {
+      "games": 626178,
+      "wins": 314093
+     },
+     "games": 2630,
+     "item": "6695",
+     "low_sample": true,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 80529,
+     "wins": 1426
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 80529
+  }
+ },
+ "800": {
+  "3081": {
+   "baseline": {
+    "games": 885014,
+    "wins": 439563
+   },
+   "items": [
+    {
+     "control": {
+      "games": 643203,
+      "wins": 318575
+     },
+     "games": 13012,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 59842,
+     "wins": 7016
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 59842
+  }
+ },
+ "804": {
+  "3081": {
+   "baseline": {
+    "games": 775928,
+    "wins": 384302
+   },
+   "items": [
+    {
+     "control": {
+      "games": 489906,
+      "wins": 239251
+     },
+     "games": 22209,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "不拆",
+     "style_holders": 77015,
+     "wins": 13197
+    },
+    {
+     "control": {
+      "games": 489906,
+      "wins": 239251
+     },
+     "games": 3897,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 77015,
+     "wins": 2290
+    },
+    {
+     "control": {
+      "games": 489906,
+      "wins": 239251
+     },
+     "games": 4705,
+     "item": "6672",
+     "low_sample": false,
+     "name": "海妖杀手",
+     "style": "不拆",
+     "style_holders": 77015,
+     "wins": 2497
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 77015
+  }
+ },
+ "805": {
+  "3081": {
+   "baseline": {
+    "games": 593956,
+    "wins": 273117
+   },
+   "items": [
+    {
+     "control": {
+      "games": 338260,
+      "wins": 152979
+     },
+     "games": 14880,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 71241,
+     "wins": 7400
+    },
+    {
+     "control": {
+      "games": 338260,
+      "wins": 152979
+     },
+     "games": 21438,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 71241,
+     "wins": 10339
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 71241
+  }
+ },
+ "81": {
+  "3081": {
+   "baseline": {
+    "games": 2147803,
+    "wins": 1002100
+   },
+   "items": [
+    {
+     "control": {
+      "games": 741010,
+      "wins": 344173
+     },
+     "games": 33141,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "AD",
+     "style_holders": 86656,
+     "wins": 17628
+    },
+    {
+     "control": {
+      "games": 647697,
+      "wins": 290969
+     },
+     "games": 3272,
+     "item": "3100",
+     "low_sample": false,
+     "name": "巫妖之祸",
+     "style": "AP",
+     "style_holders": 57479,
+     "wins": 1599
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 149829
+  }
+ },
+ "82": {
+  "3081": {
+   "baseline": {
+    "games": 956510,
+    "wins": 440200
+   },
+   "items": [
+    {
+     "control": {
+      "games": 673290,
+      "wins": 306258
+     },
+     "games": 2515,
+     "item": "6653",
+     "low_sample": true,
+     "name": "兰德里的折磨",
+     "style": "不拆",
+     "style_holders": 56512,
+     "wins": 1249
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 56512
+  }
+ },
+ "83": {
+  "3081": {
+   "baseline": {
+    "games": 115545,
+    "wins": 52744
+   },
+   "items": [
+    {
+     "control": {
+      "games": 69457,
+      "wins": 31613
+     },
+     "games": 1826,
+     "item": "2517",
+     "low_sample": true,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 7148,
+     "wins": 870
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 7148
+  }
+ },
+ "84": {
+  "3081": {
+   "baseline": {
+    "games": 486092,
+    "wins": 214208
+   },
+   "items": [
+    {
+     "control": {
+      "games": 282794,
+      "wins": 122457
+     },
+     "games": 12308,
+     "item": "3146",
+     "low_sample": false,
+     "name": "海克斯科技枪刃",
+     "style": "不拆",
+     "style_holders": 54065,
+     "wins": 6057
+    },
+    {
+     "control": {
+      "games": 282794,
+      "wins": 122457
+     },
+     "games": 10591,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 54065,
+     "wins": 4868
+    },
+    {
+     "control": {
+      "games": 282794,
+      "wins": 122457
+     },
+     "games": 9721,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 54065,
+     "wins": 4408
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 54065
+  }
+ },
+ "85": {
+  "3081": {
+   "baseline": {
+    "games": 403219,
+    "wins": 180973
+   },
+   "items": [
+    {
+     "control": {
+      "games": 263893,
+      "wins": 116499
+     },
+     "games": 5576,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 27335,
+     "wins": 2635
+    },
+    {
+     "control": {
+      "games": 263893,
+      "wins": 116499
+     },
+     "games": 8080,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 27335,
+     "wins": 3814
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 27335
+  }
+ },
+ "86": {
+  "3081": {
+   "baseline": {
+    "games": 1014604,
+    "wins": 462272
+   },
+   "items": [
+    {
+     "control": {
+      "games": 611609,
+      "wins": 274580
+     },
+     "games": 17929,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 58861,
+     "wins": 9844
+    },
+    {
+     "control": {
+      "games": 611609,
+      "wins": 274580
+     },
+     "games": 7004,
+     "item": "6631",
+     "low_sample": false,
+     "name": "挺进破坏者",
+     "style": "不拆",
+     "style_holders": 58861,
+     "wins": 3490
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 58861
+  }
+ },
+ "875": {
+  "3081": {
+   "baseline": {
+    "games": 1666745,
+    "wins": 856921
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1058804,
+      "wins": 532951
+     },
+     "games": 42988,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 107795,
+     "wins": 23556
+    },
+    {
+     "control": {
+      "games": 1058804,
+      "wins": 532951
+     },
+     "games": 3126,
+     "item": "2501",
+     "low_sample": false,
+     "name": "霸王血铠",
+     "style": "不拆",
+     "style_holders": 107795,
+     "wins": 1697
+    },
+    {
+     "control": {
+      "games": 1058804,
+      "wins": 532951
+     },
+     "games": 25297,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 107795,
+     "wins": 13723
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 107795
+  }
+ },
+ "876": {
+  "3081": {
+   "baseline": {
+    "games": 1203293,
+    "wins": 644972
+   },
+   "items": [
+    {
+     "control": {
+      "games": 954898,
+      "wins": 511859
+     },
+     "games": 6473,
+     "item": "6653",
+     "low_sample": false,
+     "name": "兰德里的折磨",
+     "style": "不拆",
+     "style_holders": 103447,
+     "wins": 3691
+    },
+    {
+     "control": {
+      "games": 954898,
+      "wins": 511859
+     },
+     "games": 3162,
+     "item": "3135",
+     "low_sample": false,
+     "name": "虚空之杖",
+     "style": "不拆",
+     "style_holders": 103447,
+     "wins": 1747
+    },
+    {
+     "control": {
+      "games": 954898,
+      "wins": 511859
+     },
+     "games": 12902,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 103447,
+     "wins": 7066
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 103447
+  }
+ },
+ "887": {
+  "3081": {
+   "baseline": {
+    "games": 798515,
+    "wins": 435018
+   },
+   "items": [
+    {
+     "control": {
+      "games": 606179,
+      "wins": 328791
+     },
+     "games": 3547,
+     "item": "3146",
+     "low_sample": false,
+     "name": "海克斯科技枪刃",
+     "style": "不拆",
+     "style_holders": 60914,
+     "wins": 2057
+    },
+    {
+     "control": {
+      "games": 606179,
+      "wins": 328791
+     },
+     "games": 11382,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 60914,
+     "wins": 6558
+    },
+    {
+     "control": {
+      "games": 606179,
+      "wins": 328791
+     },
+     "games": 11269,
+     "item": "2510",
+     "low_sample": false,
+     "name": "黄昏与黎明",
+     "style": "不拆",
+     "style_holders": 60914,
+     "wins": 6410
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 60914
+  }
+ },
+ "888": {
+  "3081": {
+   "baseline": {
+    "games": 339356,
+    "wins": 172076
+   },
+   "items": [
+    {
+     "control": {
+      "games": 290817,
+      "wins": 147855
+     },
+     "games": 3902,
+     "item": "6621",
+     "low_sample": false,
+     "name": "黎明核心",
+     "style": "不拆",
+     "style_holders": 18958,
+     "wins": 2102
+    },
+    {
+     "control": {
+      "games": 290817,
+      "wins": 147855
+     },
+     "games": 4079,
+     "item": "4005",
+     "low_sample": false,
+     "name": "帝国指令",
+     "style": "不拆",
+     "style_holders": 18958,
+     "wins": 2054
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 18958
+  }
+ },
+ "89": {
+  "3081": {
+   "baseline": {
+    "games": 811188,
+    "wins": 406886
+   },
+   "items": [
+    {
+     "control": {
+      "games": 428293,
+      "wins": 204788
+     },
+     "games": 11388,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 23016,
+     "wins": 5393
+    },
+    {
+     "control": {
+      "games": 428293,
+      "wins": 204788
+     },
+     "games": 2751,
+     "item": "6665",
+     "low_sample": true,
+     "name": "千变者贾修",
+     "style": "不拆",
+     "style_holders": 23016,
+     "wins": 1299
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 23016
+  }
+ },
+ "893": {
+  "3081": {
+   "baseline": {
+    "games": 756394,
+    "wins": 384513
+   },
+   "items": [
+    {
+     "control": {
+      "games": 505060,
+      "wins": 254271
+     },
+     "games": 24630,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 68993,
+     "wins": 13704
+    },
+    {
+     "control": {
+      "games": 505060,
+      "wins": 254271
+     },
+     "games": 13016,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 68993,
+     "wins": 6956
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 68993
+  }
+ },
+ "895": {
+  "3081": {
+   "baseline": {
+    "games": 142117,
+    "wins": 74429
+   },
+   "items": [
+    {
+     "control": {
+      "games": 88682,
+      "wins": 46221
+     },
+     "games": 2582,
+     "item": "2517",
+     "low_sample": true,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 9797,
+     "wins": 1486
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 9797
+  }
+ },
+ "897": {
+  "3081": {
+   "baseline": {
+    "games": 305327,
+    "wins": 137313
+   },
+   "items": [
+    {
+     "control": {
+      "games": 161807,
+      "wins": 68923
+     },
+     "games": 4165,
+     "item": "6665",
+     "low_sample": false,
+     "name": "千变者贾修",
+     "style": "不拆",
+     "style_holders": 17875,
+     "wins": 1952
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 17875
+  }
+ },
+ "9": {
+  "3081": {
+   "baseline": {
+    "games": 552910,
+    "wins": 260491
+   },
+   "items": [
+    {
+     "control": {
+      "games": 378154,
+      "wins": 176309
+     },
+     "games": 5321,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 36260,
+     "wins": 2649
+    },
+    {
+     "control": {
+      "games": 378154,
+      "wins": 176309
+     },
+     "games": 6860,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 36260,
+     "wins": 3319
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 36260
+  }
+ },
+ "90": {
+  "3081": {
+   "baseline": {
+    "games": 878304,
+    "wins": 449521
+   },
+   "items": [
+    {
+     "control": {
+      "games": 680752,
+      "wins": 349025
+     },
+     "games": 9279,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 73318,
+     "wins": 5010
+    },
+    {
+     "control": {
+      "games": 680752,
+      "wins": 349025
+     },
+     "games": 4589,
+     "item": "6653",
+     "low_sample": false,
+     "name": "兰德里的折磨",
+     "style": "不拆",
+     "style_holders": 73318,
+     "wins": 2431
+    },
+    {
+     "control": {
+      "games": 680752,
+      "wins": 349025
+     },
+     "games": 14761,
+     "item": "4645",
+     "low_sample": false,
+     "name": "影焰",
+     "style": "不拆",
+     "style_holders": 73318,
+     "wins": 7731
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 73318
+  }
+ },
+ "901": {
+  "3081": {
+   "baseline": {
+    "games": 1691607,
+    "wins": 848803
+   },
+   "items": [
+    {
+     "control": {
+      "games": 1069586,
+      "wins": 534054
+     },
+     "games": 63639,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 175973,
+     "wins": 37367
+    },
+    {
+     "control": {
+      "games": 1069586,
+      "wins": 534054
+     },
+     "games": 3518,
+     "item": "6695",
+     "low_sample": false,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 175973,
+     "wins": 1899
+    },
+    {
+     "control": {
+      "games": 1069586,
+      "wins": 534054
+     },
+     "games": 10038,
+     "item": "3036",
+     "low_sample": false,
+     "name": "多米尼克领主的致意",
+     "style": "不拆",
+     "style_holders": 175973,
+     "wins": 5278
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 175973
+  }
+ },
+ "902": {
+  "3081": {
+   "baseline": {
+    "games": 309971,
+    "wins": 158394
+   },
+   "items": [
+    {
+     "control": {
+      "games": 265967,
+      "wins": 136867
+     },
+     "games": 3781,
+     "item": "6621",
+     "low_sample": false,
+     "name": "黎明核心",
+     "style": "不拆",
+     "style_holders": 10697,
+     "wins": 2091
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 10697
+  }
+ },
+ "904": {
+  "3081": {
+   "baseline": {
+    "games": 476292,
+    "wins": 251847
+   },
+   "items": [
+    {
+     "control": {
+      "games": 291646,
+      "wins": 152923
+     },
+     "games": 20005,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 35845,
+     "wins": 11842
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 35845
+  }
+ },
+ "91": {
+  "3081": {
+   "baseline": {
+    "games": 798564,
+    "wins": 391528
+   },
+   "items": [
+    {
+     "control": {
+      "games": 509612,
+      "wins": 246597
+     },
+     "games": 29235,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 83992,
+     "wins": 17580
+    },
+    {
+     "control": {
+      "games": 509612,
+      "wins": 246597
+     },
+     "games": 7400,
+     "item": "6695",
+     "low_sample": false,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 83992,
+     "wins": 3820
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 83992
+  }
+ },
+ "910": {
+  "3081": {
+   "baseline": {
+    "games": 719808,
+    "wins": 377483
+   },
+   "items": [
+    {
+     "control": {
+      "games": 522935,
+      "wins": 274433
+     },
+     "games": 12255,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 55691,
+     "wins": 6750
+    },
+    {
+     "control": {
+      "games": 522935,
+      "wins": 274433
+     },
+     "games": 2529,
+     "item": "3135",
+     "low_sample": true,
+     "name": "虚空之杖",
+     "style": "不拆",
+     "style_holders": 55691,
+     "wins": 1368
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 55691
+  }
+ },
+ "92": {
+  "3081": {
+   "baseline": {
+    "games": 565656,
+    "wins": 272567
+   },
+   "items": [
+    {
+     "control": {
+      "games": 371264,
+      "wins": 178913
+     },
+     "games": 25357,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 47090,
+     "wins": 14291
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 47090
+  }
+ },
+ "950": {
+  "3081": {
+   "baseline": {
+    "games": 556586,
+    "wins": 251008
+   },
+   "items": [
+    {
+     "control": {
+      "games": 348320,
+      "wins": 155472
+     },
+     "games": 23298,
+     "item": "2517",
+     "low_sample": false,
+     "name": "无穷饥渴",
+     "style": "不拆",
+     "style_holders": 57215,
+     "wins": 12426
+    },
+    {
+     "control": {
+      "games": 348320,
+      "wins": 155472
+     },
+     "games": 2623,
+     "item": "6695",
+     "low_sample": true,
+     "name": "巨蛇之牙",
+     "style": "不拆",
+     "style_holders": 57215,
+     "wins": 1265
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 57215
+  }
+ },
+ "96": {
+  "3081": {
+   "baseline": {
+    "games": 660116,
+    "wins": 317101
+   },
+   "items": [
+    {
+     "control": {
+      "games": 227479,
+      "wins": 110754
+     },
+     "games": 3431,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "AP",
+     "style_holders": 23342,
+     "wins": 1858
+    },
+    {
+     "control": {
+      "games": 277058,
+      "wins": 130066
+     },
+     "games": 23110,
+     "item": "3153",
+     "low_sample": false,
+     "name": "破败王者之刃",
+     "style": "AD",
+     "style_holders": 35584,
+     "wins": 12475
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 60456
+  }
+ },
+ "98": {
+  "3081": {
+   "baseline": {
+    "games": 615728,
+    "wins": 318861
+   },
+   "items": [
+    {
+     "control": {
+      "games": 347132,
+      "wins": 173614
+     },
+     "games": 10072,
+     "item": "3084",
+     "low_sample": false,
+     "name": "心之钢",
+     "style": "不拆",
+     "style_holders": 18711,
+     "wins": 5299
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 18711
+  }
+ },
+ "99": {
+  "3081": {
+   "baseline": {
+    "games": 959068,
+    "wins": 469844
+   },
+   "items": [
+    {
+     "control": {
+      "games": 710438,
+      "wins": 347106
+     },
+     "games": 7060,
+     "item": "4646",
+     "low_sample": false,
+     "name": "风暴狂涌",
+     "style": "不拆",
+     "style_holders": 33726,
+     "wins": 3689
+    }
+   ],
+   "note": "样本不足，暂无装备参考",
+   "show_delta": true,
+   "show_pick_rate": false,
+   "show_rate": true,
+   "show_sample_size": false,
+   "show_winrate": true,
+   "source": "stats",
+   "total": 33726
+  }
+ }
+}
