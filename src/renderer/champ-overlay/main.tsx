@@ -18,6 +18,27 @@ function tierClass(tier: TierGrade): string {
   }
 }
 
+function tierTextColor(tier: TierGrade): string {
+  switch (tier) {
+    case 'S+':
+      return 'text-[#F5D27A]';
+    case 'S':
+      return 'text-[#E5B85B]';
+    case 'A':
+      return 'text-slate-200';
+    case 'B':
+      return 'text-[#7ce8de]';
+    default:
+      return 'text-slate-400';
+  }
+}
+
+function winRateColor(wr: number): string {
+  if (wr >= 0.53) return 'text-[#0AC8B9]';
+  if (wr >= 0.5) return 'text-slate-100';
+  return 'text-slate-400';
+}
+
 function toCssRect(rect: Rect, origin: { x: number; y: number }): React.CSSProperties {
   const dpr = window.devicePixelRatio || 1;
   return {
@@ -42,64 +63,66 @@ function ChampOverlayApp(): React.ReactElement | null {
 
   return (
     <div className="relative w-full h-full pointer-events-none">
-      {/* Bench bottom-left compact badges */}
+      {/* Bench bottom-left ultra-compact badges (unified winrate palette) */}
       {state.benchBadges.map((b) => (
         <div
           key={`bench-${b.slotIndex}-${b.championId}`}
           style={toCssRect(b.rect, origin)}
-          className="flex items-center gap-1 px-1 py-0.5 rounded-tr bg-slate-950/90 border-t border-r border-amber-500/40 leading-none shadow"
+          className="flex items-center justify-center gap-1 px-1 py-0.5 rounded bg-[#090d14]/92 leading-none shadow"
         >
-          <span className={`px-1 py-0.5 rounded text-[10px] font-bold ${tierClass(b.tier)}`}>
-            {b.tier}
-          </span>
-          <span className="text-[10px] font-mono font-semibold text-amber-200">
-            {(b.winRate * 100).toFixed(1)}%
+          <span className={`text-[10px] font-bold ${tierTextColor(b.tier)}`}>{b.tier}</span>
+          <span className={`text-[10px] tabular font-semibold ${winRateColor(b.winRate)}`}>
+            {(b.winRate * 100).toFixed(0)}%
           </span>
         </div>
       ))}
 
-      {/* Left-team bottom-right teammate champion badges */}
+      {/* Left-team bottom-right teammate champion badges (unified winrate palette) */}
       {(state.teammateBadges ?? []).map((t) => (
         <div
           key={`mate-${t.cellId}-${t.championId}`}
           style={toCssRect(t.rect, origin)}
-          className={`flex items-center justify-center gap-1 px-1.5 py-0.5 rounded-tl-md rounded-br-sm bg-slate-950/90 border leading-none shadow-md ${
-            t.isLocalPlayer ? 'border-cyan-400/70' : 'border-amber-500/45'
+          className={`flex items-center justify-center gap-1 px-1.5 py-0.5 rounded bg-[#090d14]/92 leading-none shadow-md ${
+            t.isLocalPlayer ? 'border border-[#0AC8B9]/60' : 'border border-[#C8AA6E]/35'
           }`}
         >
-          <span className={`px-1 py-0.5 rounded text-[10px] font-bold ${tierClass(t.tier)}`}>
-            {t.tier}
-          </span>
-          <span className="text-[10px] font-mono font-semibold text-emerald-300">
+          <span className={`text-[10px] font-bold ${tierTextColor(t.tier)}`}>{t.tier}</span>
+          <span className={`text-[10px] tabular font-semibold ${winRateColor(t.winRate)}`}>
             {(t.winRate * 100).toFixed(1)}%
           </span>
         </div>
       ))}
 
-      {/* Lower-half card overlays */}
+      {/* Lower-half card overlays with feathered top gradient */}
       {state.cards.map((card) => (
         <div
           key={`card-${card.slotIndex}-${card.championId}`}
-          style={toCssRect(card.rect, origin)}
-          className="rounded-b-xl bg-slate-950/88 border border-amber-500/45 p-2.5 flex flex-col justify-between shadow-xl"
+          style={{
+            ...toCssRect(card.rect, origin),
+            background:
+              'linear-gradient(to top, rgba(8,11,18,0.96) 62%, rgba(8,11,18,0.78) 84%, rgba(8,11,18,0) 100%)'
+          }}
+          className="rounded-b-xl px-2.5 pt-5 pb-2 flex flex-col justify-end gap-1"
         >
-          <div className="flex items-center justify-between gap-1.5">
+          <div className="flex items-baseline justify-between gap-1.5">
             <div className="flex items-center gap-1.5 min-w-0">
-              <span className={`px-1.5 py-0.5 rounded text-xs font-bold shrink-0 ${tierClass(card.tier)}`}>
+              <span
+                className={`px-1.5 py-0.5 rounded text-[11px] leading-none shrink-0 ${tierClass(card.tier)}`}
+              >
                 {card.tier}
               </span>
-              <span className="text-xs font-semibold text-amber-100 truncate">
-                {card.name}
-              </span>
-              <span className="text-xs font-mono font-semibold text-emerald-300 shrink-0">
+              <span className={`text-sm font-bold tabular shrink-0 ${winRateColor(card.winRate)}`}>
                 {(card.winRate * 100).toFixed(1)}%
+              </span>
+              <span className="text-[11px] font-medium text-amber-100/85 truncate">
+                {card.name}
               </span>
             </div>
             {card.rank > 0 && (
-              <span className="text-[11px] font-mono text-amber-200/80 shrink-0">#{card.rank}</span>
+              <span className="text-[11px] tabular text-[#E5B85B]/80 shrink-0">#{card.rank}</span>
             )}
           </div>
-          <p className="text-[11px] text-slate-100/95 leading-snug line-clamp-3">
+          <p className="text-[11px] text-slate-200/90 leading-snug line-clamp-2">
             {card.playstyle}
           </p>
         </div>
@@ -107,7 +130,7 @@ function ChampOverlayApp(): React.ReactElement | null {
 
       {/* Auto-imported spell confirmation pill */}
       {state.spellToast && (
-        <div className="absolute bottom-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-emerald-950/90 border border-emerald-400/50 text-emerald-200 text-xs shadow-lg">
+        <div className="hx-top-pill absolute bottom-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full text-[#7ce8de] text-xs">
           {state.spellToast}
         </div>
       )}

@@ -7,6 +7,7 @@ import type {
   RawAugment,
   RawCoreBuild,
   RawHeroAugment,
+  RawHeroAugmentItems,
   RawHeroStats,
   RawItemMeta,
   RawSpellCombo,
@@ -24,6 +25,7 @@ export interface MayhemDataStore {
   heroes: Record<string, RawHeroStats>;
   heroAugments: Record<string, Record<string, RawHeroAugment>>;
   coreBuilds: Record<string, RawCoreBuild[]>;
+  heroAugmentItems: Record<string, Record<string, RawHeroAugmentItems>>;
   heroSpells: Record<string, Record<string, RawSpellCombo>>;
   itemMeta: Record<string, RawItemMeta>;
   synergyRules: SynergyRuleset;
@@ -106,6 +108,10 @@ export class DataSyncService {
     const coreBuilds = readJsonUtf8<Record<string, RawCoreBuild[]>>(
       path.join(this.snapshotDir, 'core_builds.json')
     );
+    const haiPath = path.join(this.snapshotDir, 'hero_augment_items.json');
+    const heroAugmentItems = fs.existsSync(haiPath)
+      ? readJsonUtf8<Record<string, Record<string, RawHeroAugmentItems>>>(haiPath)
+      : {};
     const heroSpells = readJsonUtf8<Record<string, Record<string, RawSpellCombo>>>(
       path.join(this.snapshotDir, 'hero_spells.json')
     );
@@ -124,6 +130,7 @@ export class DataSyncService {
       heroes,
       heroAugments,
       coreBuilds,
+      heroAugmentItems,
       heroSpells,
       itemMeta,
       synergyRules
@@ -195,6 +202,7 @@ export class DataSyncService {
           heroes: readJsonUtf8(path.join(patchCacheDir, 'heroes.json')),
           heroAugments: readJsonUtf8(path.join(patchCacheDir, 'hero_augments.json')),
           coreBuilds: readJsonUtf8(path.join(patchCacheDir, 'core_builds.json')),
+          heroAugmentItems: current.heroAugmentItems,
           heroSpells: readJsonUtf8(path.join(patchCacheDir, 'hero_spells.json')),
           itemMeta: readJsonUtf8(path.join(patchCacheDir, 'item_metadata.json')),
           synergyRules: readJsonUtf8(this.rulesPath)

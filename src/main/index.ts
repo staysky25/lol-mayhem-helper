@@ -22,6 +22,7 @@ import type {
   VisionConfigMessage,
   VisionOutMessage
 } from '../worker/visionWorker';
+import { getMergedPickedItemAdvice } from './data/augmentItemEngine';
 import { DataSyncService } from './data/dataSyncService';
 import { generateChampionPlaystyle } from './data/playstyleGen';
 import { computeChampionTier, scoreAugmentCandidates } from './data/synergyEngine';
@@ -963,6 +964,11 @@ async function bootstrap(): Promise<void> {
         );
         const chatRoi = computeChatBoxRoi(trackedGame.clientRect, settings.calibration);
         const hero = store.heroes[String(localChampionId)];
+        const itemAdvice = getMergedPickedItemAdvice(
+          localChampionId,
+          stateMachine.pickedAugments,
+          store
+        );
 
         overlayManager?.updateGameOverlay(trackedGame.clientRect, {
           visible: true,
@@ -979,11 +985,12 @@ async function bootstrap(): Promise<void> {
             rect: layout.overlayRects[slotIndex] ?? layout.overlayRects[0]
           })),
           pickedAugments: stateMachine.pickedAugments,
+          itemAdvice,
           ocrRois: layout.ocrTitleRois,
           chatRoi,
           statusBanner:
             visionMode === 'chat_verify' && stateMachine.getPendingTransmuteId() !== null
-              ? '⏳ 等待质变结果（关闭商店或按 Z 打开聊天栏自动同步）'
+              ? '⏳ 等待质变结果（关商店或按 Z 自动同步）'
               : null
         });
       } else {
@@ -998,11 +1005,22 @@ async function bootstrap(): Promise<void> {
           cards: [],
           pendingSlotRects: [],
           pickedAugments: stateMachine.pickedAugments,
+          itemAdvice: null,
           ocrRois: [],
           chatRoi: null,
           statusBanner: null
         });
       }
+
+      const activeHero = store.heroes[String(localChampionId)];
+      const activeChampLabel = activeHero
+        ? `${activeHero.title} · ${activeHero.name}`
+        : liveSnapshot.championName || undefined;
+      const activeItemAdvice = getMergedPickedItemAdvice(
+        localChampionId,
+        stateMachine.pickedAugments,
+        store
+      );
 
       // Send health status to Control Panel
       panelManager?.sendHealth({
@@ -1018,7 +1036,9 @@ async function bootstrap(): Promise<void> {
         dataPatch: store.patch,
         dataSeq: store.seq,
         dataSource: store.sourceLabel,
+        championName: activeChampLabel,
         pickedAugments: stateMachine.pickedAugments,
+        itemAdvice: activeItemAdvice,
         lastWarning
       });
     } catch (err) {
@@ -1029,6 +1049,10 @@ async function bootstrap(): Promise<void> {
   // IPC Handlers for Control Panel
   ipcMain.handle('panel:get-initial', () => {
     const store = dataService.getStore();
+    const activeHero = store.heroes[String(localChampionId)];
+    const activeChampLabel = activeHero
+      ? `${activeHero.title} · ${activeHero.name}`
+      : liveSnapshot.championName || undefined;
     return {
       settings,
       augments: store.augments,
@@ -1045,7 +1069,13 @@ async function bootstrap(): Promise<void> {
         dataPatch: store.patch,
         dataSeq: store.seq,
         dataSource: store.sourceLabel,
+        championName: activeChampLabel,
         pickedAugments: stateMachine.pickedAugments,
+        itemAdvice: getMergedPickedItemAdvice(
+          localChampionId,
+          stateMachine.pickedAugments,
+          store
+        ),
         lastWarning
       }
     };

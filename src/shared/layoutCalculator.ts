@@ -345,7 +345,11 @@ export function computeGameAugmentLayout(
     const clippedLeft = Math.max(clientRect.x + 4, cardCenterX - halfInnerW);
     const clippedRight = Math.min(clientRect.x + W - 4, cardCenterX + halfInnerW);
     const overlayW = Math.max(isFourCard ? 110 : 120, clippedRight - clippedLeft);
-    const overlayH = Math.max(76, Math.round(H * 0.08));
+    const maxSafeH = Math.max(
+      68,
+      Math.floor(clientRect.y + H * (0.669 + calibration.cardOffsetYRatio) - overlayTop)
+    );
+    const overlayH = Math.min(maxSafeH, Math.max(76, Math.round(H * 0.098)));
     overlayRects.push(
       clampRectToBounds(
         {

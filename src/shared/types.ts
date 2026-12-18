@@ -58,6 +58,45 @@ export interface RawItemMeta {
   into?: string[];
 }
 
+export interface RawHeroAugmentItemEntry {
+  item: string;
+  name: string;
+  games: number;
+  wins: number;
+  low_sample: boolean;
+  style?: string;
+  style_holders?: number;
+  control?: {
+    games: number;
+    wins: number;
+  };
+}
+
+export interface RawHeroAugmentItems {
+  baseline?: { games: number; wins: number };
+  items: RawHeroAugmentItemEntry[];
+  source?: string;
+  total?: number;
+}
+
+export type ItemAdviceKind = 'good' | 'pivot' | 'warn';
+
+export interface AugmentItemTipItem {
+  itemId?: string;
+  name: string;
+  label: string;
+  delta?: number;
+}
+
+export interface AugmentItemTip {
+  kind: ItemAdviceKind;
+  badge: string;
+  sourceTag: string;
+  items: AugmentItemTipItem[];
+  avoid?: string;
+  compactText: string;
+}
+
 export interface LatestManifest {
   patch: string;
   seq: number;
@@ -183,6 +222,7 @@ export interface AugmentRecommendation {
   matchConfidence: number;
   matchSource: 'ocr' | 'icon' | 'manual';
   synergyNotes: SynergyNote[];
+  itemTip?: AugmentItemTip | null;
   rect: Rect;
 }
 
@@ -209,6 +249,7 @@ export interface GameOverlayState {
   cards: AugmentRecommendation[];
   pendingSlotRects?: Array<{ slotIndex: number; rect: Rect }>;
   pickedAugments: PickedAugmentEntry[];
+  itemAdvice?: AugmentItemTip | null;
   ocrRois: Rect[];
   chatRoi: Rect | null;
   statusBanner: string | null;
@@ -236,7 +277,9 @@ export interface HealthStatus {
   dataPatch: string;
   dataSeq: number;
   dataSource: string;
+  championName?: string;
   pickedAugments: PickedAugmentEntry[];
+  itemAdvice?: AugmentItemTip | null;
   lastWarning: string | null;
 }
 

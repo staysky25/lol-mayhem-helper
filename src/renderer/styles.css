@@ -19,23 +19,145 @@ body,
   pointer-events: none;
 }
 
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hextech Minimal restrained tier badges (no rainbow gradients) */
 .tier-sp {
-  background: linear-gradient(135deg, #f59e0b, #ef4444);
-  color: #ffffff;
+  background: linear-gradient(180deg, #f2cc70, #d4a342);
+  color: #161108;
+  font-weight: 800;
 }
 .tier-s {
-  background: linear-gradient(135deg, #d97706, #f59e0b);
-  color: #ffffff;
+  background: rgba(229, 184, 91, 0.16);
+  color: #f0ca75;
+  border: 1px solid rgba(229, 184, 91, 0.48);
+  font-weight: 700;
 }
 .tier-a {
-  background: linear-gradient(135deg, #7c3aed, #a855f7);
-  color: #ffffff;
+  background: rgba(226, 232, 240, 0.11);
+  color: #e2e8f0;
+  border: 1px solid rgba(226, 232, 240, 0.28);
+  font-weight: 700;
 }
 .tier-b {
-  background: linear-gradient(135deg, #0284c7, #38bdf8);
-  color: #ffffff;
+  background: rgba(10, 200, 185, 0.11);
+  color: #7ce8de;
+  border: 1px solid rgba(10, 200, 185, 0.3);
+  font-weight: 600;
 }
 .tier-c {
-  background: linear-gradient(135deg, #475569, #64748b);
-  color: #ffffff;
+  background: rgba(100, 116, 139, 0.16);
+  color: #94a3b8;
+  border: 1px solid rgba(100, 116, 139, 0.26);
+  font-weight: 600;
+}
+
+/* Card & pill surfaces */
+.hx-card-best {
+  background: linear-gradient(180deg, rgba(16, 20, 29, 0.95) 0%, rgba(10, 13, 20, 0.97) 100%);
+  border: 1px solid rgba(229, 184, 91, 0.68);
+  box-shadow: 0 0 0 1px rgba(229, 184, 91, 0.18), 0 12px 28px rgba(0, 0, 0, 0.6),
+    0 0 22px rgba(229, 184, 91, 0.16);
+}
+.hx-card-best::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(229, 184, 91, 0.15), #f5d27a, #e5b85b, rgba(229, 184, 91, 0.15));
+  border-radius: 10px 10px 0 0;
+}
+.hx-card-dim {
+  background: rgba(10, 13, 20, 0.8);
+  border: 1px solid rgba(200, 170, 110, 0.2);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+.hx-top-pill {
+  background: rgba(9, 12, 19, 0.9);
+  border: 1px solid rgba(200, 170, 110, 0.28);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+.hx-item-bar {
+  background: rgba(9, 12, 19, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+.hx-panel-bg {
+  background:
+    radial-gradient(circle at 85% 0%, rgba(10, 200, 185, 0.08), transparent 45%),
+    radial-gradient(circle at 10% 0%, rgba(229, 184, 91, 0.09), transparent 40%),
+    #0b0f17;
+}
+
+/* Smooth shimmer bar for rerolling slots */
+@keyframes hxShimmer {
+  0% {
+    background-position: -220% 0;
+  }
+  100% {
+    background-position: 220% 0;
+  }
+}
+.hx-shimmer-bar {
+  background: linear-gradient(
+    90deg,
+    rgba(10, 200, 185, 0.12) 0%,
+    rgba(10, 200, 185, 0.68) 50%,
+    rgba(10, 200, 185, 0.12) 100%
+  );
+  background-size: 220% 100%;
+  animation: hxShimmer 1.5s ease-in-out infinite;
+}
+
+@keyframes hxPulseDot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+}
+.hx-live-dot {
+  animation: hxPulseDot 2.2s ease-in-out infinite;
+}
+
+/* Custom Switch (replaces native browser checkbox) */
+.hx-switch {
+  width: 34px;
+  height: 19px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.22);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  position: relative;
+  transition: all 180ms ease;
+  cursor: pointer;
+  flex-shrink: 0;
+  padding: 0;
+}
+.hx-switch[data-on='true'] {
+  background: rgba(10, 200, 185, 0.22);
+  border-color: rgba(10, 200, 185, 0.72);
+}
+.hx-switch::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 13px;
+  height: 13px;
+  border-radius: 999px;
+  background: #94a3b8;
+  transition: all 180ms ease;
+}
+.hx-switch[data-on='true']::after {
+  transform: translateX(15px);
+  background: #0ac8b9;
+  box-shadow: 0 0 8px rgba(10, 200, 185, 0.65);
 }

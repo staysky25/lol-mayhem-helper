@@ -35,13 +35,13 @@ export class PanelAndTrayManager {
 
   public createPanel(): BrowserWindow {
     const win = new BrowserWindow({
-      width: 420,
-      height: 540,
+      width: 416,
+      height: 560,
       minWidth: 360,
-      minHeight: 420,
+      minHeight: 440,
       show: true,
       title: 'LOL 海克斯大乱斗助手',
-      backgroundColor: '#0b1120',
+      backgroundColor: '#0b0f17',
       autoHideMenuBar: true,
       webPreferences: {
         preload: path.join(__dirname, '../preload/index.js'),

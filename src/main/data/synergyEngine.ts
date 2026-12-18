@@ -8,6 +8,7 @@ import type {
   TierGrade
 } from '@shared/types';
 import { clamp } from '@shared/layoutCalculator';
+import { getAugmentItemTip } from './augmentItemEngine';
 import type { MayhemDataStore } from './dataSyncService';
 
 const BAYES_PRIOR_GAMES = 80;
@@ -286,6 +287,7 @@ export function scoreAugmentCandidates(
       matchConfidence: cand.matchConfidence,
       matchSource: cand.matchSource,
       synergyNotes: allNotes.slice(0, 3),
+      itemTip: getAugmentItemTip(championId, cand.augmentId, pickedAugments, store),
       rect: cand.rect
     };
   });
